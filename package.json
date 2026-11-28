@@ -1,0 +1,31 @@
+{
+  "name": "hyf-c56-core-week-5-debugging",
+  "version": "0.0.1",
+  "description": "A deep dive on debugging for HackYourFuture Core program week 5, task 3",
+  "author": "Sherif Abushadi",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "task3": "vitest run task-3/countVowels.test.js",
+    "task3:fixed": "vitest run task-3/fixed",
+    "zoo": "vitest run bug-zoo",
+    "task3:refactoring": "vitest run task-3/refactoring",
+    "site": "node docs/i18n/site/scripts/site.mjs",
+    "site:dev": "node docs/i18n/site/scripts/sync.mjs && cd docs/i18n/site && astro dev",
+    "site:build": "node docs/i18n/site/scripts/sync.mjs && cd docs/i18n/site && astro build",
+    "site:preview": "cd docs/i18n/site && astro preview --force"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "@clack/prompts": "^1.9.0",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.0",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "astro": "^7.4.13",
+    "astro-mermaid": "^2.2.1",
+    "mermaid": "^12.4.0",
+    "starlight-links-validator": "^0.27.1",
+    "vitest": "^5.1.2"
+  }
+}

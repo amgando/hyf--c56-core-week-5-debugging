@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+docs/i18n/site/src/content/docs/
+docs/i18n/site/dist/
+docs/i18n/site/.astro/
