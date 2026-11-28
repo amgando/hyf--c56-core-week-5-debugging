@@ -1,0 +1,19 @@
+/* Arabic and Persian pages each use a typeface that is made for that language. */
+:root[lang="ar"] {
+  --sl-font: "IBM Plex Sans Arabic";
+}
+:root[lang="fa"] {
+  --sl-font: "Vazirmatn";
+}
+
+/* An English phrase inside an Arabic line stays in one piece and is not split over two lines. */
+span[dir="ltr"] {
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+/* Inline code on a right-to-left page reads left to right, so `test(` does not show as `)test`. */
+:root[dir="rtl"] :not(pre) > code {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
