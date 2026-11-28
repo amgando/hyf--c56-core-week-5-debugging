@@ -11,7 +11,7 @@ const root = path.resolve(import.meta.dirname, "..");
 // The site has its own package.json, so the repo's `npm install` stays small.
 // The first `npm run site` installs the site's packages. This needs only Node, so it runs before anything is imported from them.
 if (!existsSync(path.join(root, "node_modules", "astro"))) {
-  console.log("Installing the site's packages. The first time takes a minute or two.");
+  console.log("Installing the site's packages. This happens only the first time.");
   const args = ["install", "--no-audit", "--no-fund", "--loglevel=error"];
   const npm = process.env.npm_execpath;
   const result = npm
