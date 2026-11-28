@@ -13,19 +13,11 @@
     "zoo": "vitest run bug-zoo",
     "task3:refactoring": "vitest run task-3/refactoring",
     "site": "node docs/i18n/site/scripts/site.mjs",
-    "site:dev": "node docs/i18n/site/scripts/sync.mjs && cd docs/i18n/site && astro dev",
-    "site:build": "node docs/i18n/site/scripts/sync.mjs && cd docs/i18n/site && astro build",
-    "site:preview": "cd docs/i18n/site && astro preview --force"
+    "site:dev": "npm --prefix docs/i18n/site install --no-audit --no-fund --loglevel=error && npm --prefix docs/i18n/site run dev",
+    "site:build": "npm --prefix docs/i18n/site install --no-audit --no-fund --loglevel=error && npm --prefix docs/i18n/site run build",
+    "site:preview": "npm --prefix docs/i18n/site run preview"
   },
   "devDependencies": {
-    "@astrojs/starlight": "^0.43.2",
-    "@clack/prompts": "^1.9.0",
-    "@fontsource/ibm-plex-sans-arabic": "^5.3.0",
-    "@fontsource/vazirmatn": "^5.3.0",
-    "astro": "^7.4.13",
-    "astro-mermaid": "^2.2.1",
-    "mermaid": "^12.4.0",
-    "starlight-links-validator": "^0.27.1",
     "vitest": "^5.1.2"
   }
 }

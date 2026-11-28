@@ -1,0 +1,22 @@
+{
+  "name": "hyf-c56-core-week-5-debugging-site",
+  "description": "The translated pages of the repo as a website. Installed on the first `npm run site`, not by the repo's `npm install`.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/sync.mjs && astro dev",
+    "build": "node scripts/sync.mjs && astro build",
+    "preview": "astro preview --force"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "@clack/prompts": "^1.9.0",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.0",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "astro": "^7.4.13",
+    "astro-mermaid": "^2.2.1",
+    "github-slugger": "^2.0.0",
+    "mermaid": "^12.4.0",
+    "starlight-links-validator": "^0.27.1"
+  }
+}
