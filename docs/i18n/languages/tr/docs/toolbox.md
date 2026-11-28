@@ -27,14 +27,14 @@ Sorun giderme ("troubleshooting") açısından uzman ile yeni başlayan arasınd
 Aşağıda bir hata mesajı var; okunacak kısımları ve görmezden gelinecek kısımlarıyla birlikte. Bu, `countVowels` fonksiyonunun ("function") şu sürümü için Node.js'in verdiği çıktı. Bu sürümde `i <= text.length` döngüsü ("loop") var ve fonksiyon `text[i].toLowerCase()` çağırıyor:
 
 ```
-/home/you/countVowels.js:5
+file:///home/you/countVowels.js:5
     const letter = text[i].toLowerCase();
                            ^
 
 TypeError: Cannot read properties of undefined (reading 'toLowerCase')
-    at countVowels (/home/you/countVowels.js:5:28)
-    at Object.<anonymous> (/home/you/countVowels.js:15:13)
-    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at countVowels (file:///home/you/countVowels.js:5:28)
+    at file:///home/you/countVowels.js:15:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
 ```
 
 | Kısım | Sana ne söylüyor |
@@ -44,8 +44,8 @@ TypeError: Cannot read properties of undefined (reading 'toLowerCase')
 | `Cannot read properties of undefined` | Bir şey `undefined` ve kod onu kullanmaya çalıştı. |
 | `(reading 'toLowerCase')` | Kod onun üzerinde `.toLowerCase` kullanmaya çalıştı. Yani `text[i]` değeri `undefined`. |
 | `at countVowels (...:5:28)` | Fonksiyon, satır (5) ve sütun (28). |
-| `at Object.<anonymous> (...:15:13)` | `countVowels` fonksiyonunu çağıran satır. Yığın izi budur: programın oraya nasıl geldiği. |
-| `at Module._compile (node:internal...` | `node:` ile başlayan satırlar Node.js'in içindedir. Onları görmezden gel. |
+| `at file:///...:15:13` | `countVowels` fonksiyonunu çağıran satır. Yığın izi budur: programın oraya nasıl geldiği. |
+| `at ModuleJob.run (node:internal...` | `node:` ile başlayan satırlar Node.js'in içindedir. Onları görmezden gel. |
 
 Hata mesajı `text[i]` değerinin neden `undefined` olduğunu söylemez. Sana nereye bakacağını söyler. Böylece çevrimin 3. adımı senin yerine yapılmış olur.
 

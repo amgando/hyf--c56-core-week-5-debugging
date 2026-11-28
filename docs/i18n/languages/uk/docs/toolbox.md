@@ -27,14 +27,14 @@
 Ось одне повідомлення про помилку: які частини в ньому читати, а які ігнорувати. Це вивід Node.js для версії `countVowels`, у якій є цикл ("loop") `i <= text.length` і яка викликає `text[i].toLowerCase()`:
 
 ```
-/home/you/countVowels.js:5
+file:///home/you/countVowels.js:5
     const letter = text[i].toLowerCase();
                            ^
 
 TypeError: Cannot read properties of undefined (reading 'toLowerCase')
-    at countVowels (/home/you/countVowels.js:5:28)
-    at Object.<anonymous> (/home/you/countVowels.js:15:13)
-    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at countVowels (file:///home/you/countVowels.js:5:28)
+    at file:///home/you/countVowels.js:15:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
 ```
 
 | Частина | Що вона вам каже |
@@ -44,8 +44,8 @@ TypeError: Cannot read properties of undefined (reading 'toLowerCase')
 | `Cannot read properties of undefined` | Щось має значення `undefined`, і код спробував ним скористатися. |
 | `(reading 'toLowerCase')` | Код спробував застосувати до нього `.toLowerCase`. Отже, `text[i]` дорівнює `undefined`. |
 | `at countVowels (...:5:28)` | Функція ("function"), рядок (5) і стовпець (28). |
-| `at Object.<anonymous> (...:15:13)` | Рядок, який викликав `countVowels`. Це і є трасування стека: як програма туди потрапила. |
-| `at Module._compile (node:internal...` | Рядки, які починаються з `node:`, належать до самого Node.js. Ігноруйте їх. |
+| `at file:///...:15:13` | Рядок, який викликав `countVowels`. Це і є трасування стека: як програма туди потрапила. |
+| `at ModuleJob.run (node:internal...` | Рядки, які починаються з `node:`, належать до самого Node.js. Ігноруйте їх. |
 
 Повідомлення про помилку не каже, чому `text[i]` дорівнює `undefined`. Воно показує, куди дивитися. Це крок 3 кола, який уже зроблено за вас.
 

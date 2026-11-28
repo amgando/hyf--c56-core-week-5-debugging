@@ -15,8 +15,8 @@ Bu repo ("repository"), HackYourFuture Core programı 5. hafta ödevinin 3. gör
 | Adım | Oku ya da yap | Süre |
 |---|---|---|
 | 1 | Bu sayfa | 10 dakika |
-| 2 | [task-3/](task-3/README.md): çevrimle yapılmış 3. görev | 30 dakika |
-| 3 | [bug-zoo/](bug-zoo/README.md): bulup düzelteceğin sekiz bug (yazılım hatası) | 1 ila 2 saat |
+| 2 | [task-3/](../../../../task-3/README.md): çevrimle yapılmış 3. görev | 30 dakika |
+| 3 | [bug-zoo/](../../../../bug-zoo/README.md): bulup düzelteceğin sekiz bug (yazılım hatası) | 1 ila 2 saat |
 | 4 | [docs/the-loop.md](docs/the-loop.md): her adımın ayrıntısı | 15 dakika |
 | 5 | [docs/toolbox.md](docs/toolbox.md): araçlar ve takıldığında ne yapacağın | 15 dakika |
 | 6 | [docs/frameworks.md](docs/frameworks.md): başka alanlardaki aynı çevrim | 15 dakika |
@@ -24,7 +24,7 @@ Bu repo ("repository"), HackYourFuture Core programı 5. hafta ödevinin 3. gör
 
 ## Kurulum
 
-Node.js 20 ya da daha yeni bir sürüm gerekiyor.
+Node.js 24 ya da daha yeni bir sürüm gerekiyor.
 
 ```bash
 npm install
@@ -65,7 +65,7 @@ Hata ayıklama araçları tam olarak bunun için var. Programının kaputunu aç
 
 Bu araçlarla 5. haftanın Logging, Debugging ve Unit testing sayfalarında tanıştın.
 
-Henüz kullanmasan bile bilmende fayda olan bir araç türü daha var. Normal bir testte girdiyi sen seçersin. Peki ya aklına gelmeyen girdiler? Bazı araçlar girdileri senin yerine bilgisayarın seçmesini sağlar: yüzlerce rastgele girdi seçer ve hangisinin kodunun yanlış sonuç vermesine ya da hatayla durmasına yol açtığını söyler. Buna "fuzzing" denir (bir programı "fuzz" etmek, ona çok sayıda rastgele girdi atmak demektir). Aramayı aklına bile getirmediğin bug'ları görmenin bir yoludur. Biraz daha okumak istersen, [burada kısa bir özet var](docs/toolbox.md#let-the-computer-choose-the-input); içinde 3. görevdeki fonksiyon üzerinde bir örnek de var.
+Henüz kullanmasan bile bilmende fayda olan bir araç türü daha var. Normal bir testte girdiyi sen seçersin. Peki ya aklına gelmeyen girdiler? Bazı araçlar girdileri senin yerine bilgisayarın seçmesini sağlar: yüzlerce rastgele girdi seçer ve hangisinin kodunun yanlış sonuç vermesine ya da hatayla durmasına yol açtığını söyler. Buna "fuzzing" denir (bir programı "fuzz" etmek, ona çok sayıda rastgele girdi atmak demektir). Aramayı aklına bile getirmediğin bug'ları görmenin bir yoludur. Biraz daha okumak istersen, [burada kısa bir özet var](docs/toolbox.md#girdiyi-bilgisayar-seçsin); içinde 3. görevdeki fonksiyon üzerinde bir örnek de var.
 
 Yani takıldığını hissettiğinde ve sonra ne yapacağını bilmediğinde, kodu hemen değiştirmemeye çalış. Önce daha fazlasını görmenin bir yolunu bul.
 
@@ -121,7 +121,7 @@ flowchart TD
 - **Görünürlük.** Başka bir değere ya da daha önceki bir âna bak.
 - **Konum.** Arama alanını yeniden ikiye böl.
 - **Hipotez.** Tahminin yanlış çıktı. Bu, kod hakkında doğru sandığın bir şeyin doğru olmadığını söyler.
-- **Hedef.** Belki küçük düzeltme yanlış düzeltmedir ve kodu yeniden yazmak bug'ı nedeniyle birlikte ortadan kaldırır. Bir örnek için [task-3/](task-3/README.md) sayfasına bak.
+- **Hedef.** Belki küçük düzeltme yanlış düzeltmedir ve kodu yeniden yazmak bug'ı nedeniyle birlikte ortadan kaldırır. Bir örnek için [task-3/](../../../../task-3/README.md) sayfasına bak.
 
 ## 3. görev sana ne gösteriyor
 
@@ -145,7 +145,7 @@ countVowels(""): 0
 - **Arıza**, görebildiğin yanlış bir sonuçtur.
 - Kodda bir kusur olabilir ve hiçbir arıza ortaya çıkmayabilir. Arızayı ancak doğru girdiyi seçtiğinde görürsün.
 
-Yani 3. görevin ilk adımı hata ayıklayıcıyı açmak değil. İlk adım, yanlış sonuç veren bir girdi bulmak. [task-3/](task-3/README.md) sayfasında devam et.
+Yani 3. görevin ilk adımı hata ayıklayıcıyı açmak değil. İlk adım, yanlış sonuç veren bir girdi bulmak. [task-3/](../../../../task-3/README.md) sayfasında devam et.
 
 ## Aynı çevrimin birçok adı var
 
@@ -173,4 +173,4 @@ Yani 3. görevin ilk adımı hata ayıklayıcıyı açmak değil. İlk adım, ya
 
 ## Atıf
 
-[task-3/countVowels.js](task-3/countVowels.js) dosyasındaki fonksiyon ve ödev metni [HackYourFuture müfredatından](https://hub.hackyourfuture.nl/core-program-week-5) gelir. Müfredat [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) lisansıyla yayımlanmıştır. Bu repo da aynı lisansı kullanır.
+[task-3/countVowels.js](../../../../task-3/countVowels.js) dosyasındaki fonksiyon ve ödev metni [HackYourFuture müfredatından](https://hub.hackyourfuture.nl/core-program-week-5) gelir. Müfredat [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) lisansıyla yayımlanmıştır. Bu repo da aynı lisansı kullanır.

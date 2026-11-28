@@ -11,7 +11,7 @@
 
 ## نقطة البداية
 
-الدالّة <span dir="ltr">("function")</span> `countVowels` من [المهمة 3](../task-3/README.md) بعد إصلاحها. تنجح الاختبارات الثمانية كلها.
+الدالّة <span dir="ltr">("function")</span> `countVowels` من [المهمة 3](../../../../../task-3/README.md) بعد إصلاحها. تنجح الاختبارات الثمانية كلها.
 
 ```js
 export function countVowels(text) {
@@ -35,7 +35,7 @@ export function countVowels(text) {
 }
 ```
 
-المصدر: [الأسطر من 4 إلى 22 في task-3/fixed/countVowels-minimal.js](../task-3/fixed/countVowels-minimal.js#L4-L22).
+المصدر: [الأسطر من 4 إلى 22 في task-3/fixed/countVowels-minimal.js](../../../../../task-3/fixed/countVowels-minimal.js#L4-L22).
 
 الكود يعمل. ثلاثة أشياء في طريقة كتابته يمكن أن تكون أفضل، ولكلٍّ منها خطوته.
 
@@ -61,7 +61,7 @@ export function countVowels(text) {
 }
 ```
 
-المصدر: [task-3/refactoring/step-1.js](../task-3/refactoring/step-1.js).
+المصدر: [task-3/refactoring/step-1.js](../../../../../task-3/refactoring/step-1.js).
 
 لم تتغيّر حلقة التكرار <span dir="ltr">("loop")</span>. شغّل الاختبارات قبل الخطوة التالية.
 
@@ -85,7 +85,7 @@ export function countVowels(text) {
 }
 ```
 
-المصدر: [task-3/refactoring/step-2.js](../task-3/refactoring/step-2.js).
+المصدر: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
 لا يوجد `i`، ولا `<`، ولا `.length`. الغلطة بفارق واحد (<span dir="ltr">"off-by-one error"</span>) التي كانت في المهمة 3 لا يمكن أن تُكتب في حلقة التكرار هذه.
 
@@ -113,7 +113,7 @@ export function countVowels(text) {
 }
 ```
 
-المصدر: [task-3/refactoring/step-3.js](../task-3/refactoring/step-3.js).
+المصدر: [task-3/refactoring/step-3.js](../../../../../task-3/refactoring/step-3.js).
 
 صارت حلقة التكرار تُقرأ مثل الجملة التي تنفّذها تقريباً: لكل حرف في النص، إذا كان حرف علّة، فعُدّه.
 

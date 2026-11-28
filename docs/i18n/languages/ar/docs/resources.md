@@ -36,7 +36,7 @@
 | <span dir="ltr">[The `debugger` statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger)</span>، MDN | مرجع | |
 | <span dir="ltr">[JavaScript error reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors)</span>، MDN | مرجع | ابحث فيه عن رسالة خطأ <span dir="ltr">("error message")</span> لا تعرفها. |
 | [git bisect](https://git-scm.com/docs/git-bisect) | توثيق | بحث ثنائي <span dir="ltr">("binary search")</span> عبر التغييرات المسجّلة في Git <span dir="ltr">("commits")</span>. |
-| [fast-check](https://fast-check.dev/) | مكتبة | تطبّق في JavaScript ما يسمّى <span dir="ltr">property-based testing</span>: اختبار تكتب فيه قاعدة تصحّ لكل مُدخل <span dir="ltr">("input")</span>، وتجرّب الأداة مئات المُدخلات العشوائية. الحاسوب هو الذي يختار المُدخلات. انظر المثال في [الملف toolbox.md](toolbox.md#let-the-computer-choose-the-input). |
+| [fast-check](https://fast-check.dev/) | مكتبة | تطبّق في JavaScript ما يسمّى <span dir="ltr">property-based testing</span>: اختبار تكتب فيه قاعدة تصحّ لكل مُدخل <span dir="ltr">("input")</span>، وتجرّب الأداة مئات المُدخلات العشوائية. الحاسوب هو الذي يختار المُدخلات. انظر المثال في [الملف toolbox.md](toolbox.md#دع-الحاسوب-يختار-المُدخل-input). |
 | [Stryker Mutator](https://stryker-mutator.io/) | أداة | تطبّق في JavaScript ما يسمّى <span dir="ltr">mutation testing</span>: اختبار يضع أخطاء برمجية <span dir="ltr">("bugs")</span> صغيرة في الكود عمداً ليرى هل تلاحظها الاختبارات. فهي تختبر اختباراتك. |
 | <span dir="ltr">[Run and debug JavaScript applications with VS Code](https://www.youtube.com/watch?v=z2EsUIJKk6o)</span>، <span dir="ltr">Burke Holland</span> | فيديو | الفيديو الموجود في صفحة Debugging من الأسبوع 5. |
 

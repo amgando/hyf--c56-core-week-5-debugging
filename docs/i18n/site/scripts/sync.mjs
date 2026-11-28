@@ -53,11 +53,21 @@ function translateAnchor(anchor, repoPath, language) {
   return position === -1 ? anchor : (anchorsOf(translated)[position] ?? anchor);
 }
 
+// The repo path a link points at. A translation writes its links relative to its own folder,
+// so that they also work on GitHub: a link to a translated page stays inside the language folder,
+// and a link to any other file climbs out of it.
+function repoPathOf(file, page, language) {
+  const languageFolder = `docs/i18n/languages/${language}/`;
+  const folder = language ? path.posix.join(languageFolder, path.posix.dirname(page)) : path.posix.dirname(page);
+  const resolved = path.posix.normalize(path.posix.join(folder, file));
+  return language && resolved.startsWith(languageFolder) ? resolved.slice(languageFolder.length) : resolved;
+}
+
 function convertLink(target, page, language) {
   if (/^([a-z]+:|#)/i.test(target)) return target;
 
   const [file, anchor] = target.split("#");
-  const repoPath = path.posix.normalize(path.posix.join(path.posix.dirname(page), file));
+  const repoPath = repoPathOf(file, page, language);
   if (pages.includes(repoPath)) {
     const hash = anchor ? `#${translateAnchor(anchor, repoPath, language)}` : "";
     const prefix = language ? `/${language}` : "";

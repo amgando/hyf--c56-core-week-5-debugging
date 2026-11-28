@@ -36,7 +36,7 @@ Tüm bağlantılar 26 Kasım 2026'da denendi.
 | [The `debugger` statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger), MDN | Başvuru kaynağı | |
 | [JavaScript error reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors), MDN | Başvuru kaynağı | Tanımadığın bir hata mesajını ("error message") burada ara. |
 | [git bisect](https://git-scm.com/docs/git-bisect) | Dokümantasyon | Commit'lerin arasında ikili arama ("binary search"). |
-| [fast-check](https://fast-check.dev/) | Kütüphane | JavaScript için property-based testing, yani her girdi ("input") için doğru olması gereken bir kural yazdığın test yöntemi. Girdileri bilgisayar seçer. [toolbox.md](toolbox.md#let-the-computer-choose-the-input) dosyasındaki örneğe bak. |
+| [fast-check](https://fast-check.dev/) | Kütüphane | JavaScript için property-based testing, yani her girdi ("input") için doğru olması gereken bir kural yazdığın test yöntemi. Girdileri bilgisayar seçer. [toolbox.md](toolbox.md#girdiyi-bilgisayar-seçsin) dosyasındaki örneğe bak. |
 | [Stryker Mutator](https://stryker-mutator.io/) | Araç | JavaScript için mutasyon testi ("mutation testing"). Testlerini test eder. |
 | [Run and debug JavaScript applications with VS Code](https://www.youtube.com/watch?v=z2EsUIJKk6o), Burke Holland | Video | 5. haftanın Debugging sayfasındaki video. |
 

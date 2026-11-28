@@ -27,14 +27,14 @@
 هذه رسالة خطأ واحدة، مع الأجزاء التي تقرؤها والأجزاء التي تتجاهلها. هي مُخرَج Node.js لنسخة من الدالّة <span dir="ltr">("function")</span> `countVowels` فيها حلقة التكرار <span dir="ltr">("loop")</span> `i <= text.length`، وتستدعي `text[i].toLowerCase()`:
 
 ```
-/home/you/countVowels.js:5
+file:///home/you/countVowels.js:5
     const letter = text[i].toLowerCase();
                            ^
 
 TypeError: Cannot read properties of undefined (reading 'toLowerCase')
-    at countVowels (/home/you/countVowels.js:5:28)
-    at Object.<anonymous> (/home/you/countVowels.js:15:13)
-    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at countVowels (file:///home/you/countVowels.js:5:28)
+    at file:///home/you/countVowels.js:15:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
 ```
 
 | الجزء | ما يخبرك به |
@@ -44,8 +44,8 @@ TypeError: Cannot read properties of undefined (reading 'toLowerCase')
 | العبارة `Cannot read properties of undefined` | قيمة شيء ما هي `undefined`، وحاول الكود أن يستعمله. |
 | العبارة `(reading 'toLowerCase')` | حاول الكود أن يستدعي `.toLowerCase` عليه. إذن قيمة `text[i]` هي `undefined`. |
 | السطر `at countVowels (...:5:28)` | الدالّة، والسطر (5)، والعمود (28). |
-| السطر `at Object.<anonymous> (...:15:13)` | السطر الذي استدعى `countVowels`. هذا هو تتبّع المكدّس: كيف وصل البرنامج إلى هناك. |
-| السطر `at Module._compile (node:internal...` | الأسطر التي تبدأ بـ `node:` هي من داخل Node.js. تجاهلها. |
+| السطر `at file:///...:15:13` | السطر الذي استدعى `countVowels`. هذا هو تتبّع المكدّس: كيف وصل البرنامج إلى هناك. |
+| السطر `at ModuleJob.run (node:internal...` | الأسطر التي تبدأ بـ `node:` هي من داخل Node.js. تجاهلها. |
 
 لا تقول رسالة الخطأ لماذا قيمة `text[i]` هي `undefined`. هي تخبرك أين تنظر. هذه هي الخطوة 3 من الدورة، وقد أُنجزت لك.
 

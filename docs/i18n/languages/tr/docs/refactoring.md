@@ -11,7 +11,7 @@
 
 ## Başlangıç noktası
 
-[3. görevdeki](../task-3/README.md) düzeltilmiş `countVowels`. Sekiz testin hepsi geçiyor.
+[3. görevdeki](../../../../../task-3/README.md) düzeltilmiş `countVowels`. Sekiz testin hepsi geçiyor.
 
 ```js
 export function countVowels(text) {
@@ -35,7 +35,7 @@ export function countVowels(text) {
 }
 ```
 
-Kaynak: [task-3/fixed/countVowels-minimal.js, 4. satırdan 22. satıra kadar](../task-3/fixed/countVowels-minimal.js#L4-L22).
+Kaynak: [task-3/fixed/countVowels-minimal.js, 4. satırdan 22. satıra kadar](../../../../../task-3/fixed/countVowels-minimal.js#L4-L22).
 
 Kod çalışıyor. Nasıl yazıldığına dair üç şey daha iyi olabilir ve her biri kendi adımında ele alınıyor.
 
@@ -61,7 +61,7 @@ export function countVowels(text) {
 }
 ```
 
-Kaynak: [task-3/refactoring/step-1.js](../task-3/refactoring/step-1.js).
+Kaynak: [task-3/refactoring/step-1.js](../../../../../task-3/refactoring/step-1.js).
 
 Döngü ("loop") değiştirilmedi. Bir sonraki adıma geçmeden önce testleri çalıştır.
 
@@ -85,7 +85,7 @@ export function countVowels(text) {
 }
 ```
 
-Kaynak: [task-3/refactoring/step-2.js](../task-3/refactoring/step-2.js).
+Kaynak: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
 Ne `i` var ne `<` ne de `.length`. 3. görevdeki off-by-one hatası ("off-by-one error", yani bir adım fazla ya da eksik) bu döngüde yazılamaz.
 
@@ -113,7 +113,7 @@ export function countVowels(text) {
 }
 ```
 
-Kaynak: [task-3/refactoring/step-3.js](../task-3/refactoring/step-3.js).
+Kaynak: [task-3/refactoring/step-3.js](../../../../../task-3/refactoring/step-3.js).
 
 Döngü artık neredeyse uyguladığı cümle gibi okunuyor: metnin her harfi için, harf sesli harfse onu say.
 

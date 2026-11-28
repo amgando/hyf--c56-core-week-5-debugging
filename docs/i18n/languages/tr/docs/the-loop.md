@@ -96,7 +96,7 @@ Kurallar:
 - Değişiklik işe yaramazsa onu geri al. İşe yaramayan bir değişikliğin üstüne ikinci bir değişiklik koyma.
 - Sonucu değil, nedeni düzelt. Bir toplam 1 farkla yanlışsa düzeltme `total - 1` değildir.
 
-Bazen doğru düzeltme küçük değildir. Kodun yapısı belli bir tür bug'ın ortaya çıkmasını kolaylaştırıyorsa yapıyı değiştir. [3. görevdeki](../task-3/README.md#an-aside-refactoring) refactoring (kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme) hakkındaki ara nota bak. Refactor etmeye ancak güvenilir testlerin olduğunda başlarsın.
+Bazen doğru düzeltme küçük değildir. Kodun yapısı belli bir tür bug'ın ortaya çıkmasını kolaylaştırıyorsa yapıyı değiştir. [3. görevdeki](../../../../../task-3/README.md#an-aside-refactoring) refactoring (kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme) hakkındaki ara nota bak. Refactor etmeye ancak güvenilir testlerin olduğunda başlarsın.
 
 Dikkat etmen gerekenler:
 

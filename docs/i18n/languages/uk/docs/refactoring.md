@@ -11,7 +11,7 @@
 
 ## Вихідна точка
 
-Виправлений `countVowels` із [завдання 3](../task-3/README.md). Усі вісім тестів проходять.
+Виправлений `countVowels` із [завдання 3](../../../../../task-3/README.md). Усі вісім тестів проходять.
 
 ```js
 export function countVowels(text) {
@@ -35,7 +35,7 @@ export function countVowels(text) {
 }
 ```
 
-Джерело: [task-3/fixed/countVowels-minimal.js, рядки 4–22](../task-3/fixed/countVowels-minimal.js#L4-L22).
+Джерело: [task-3/fixed/countVowels-minimal.js, рядки 4–22](../../../../../task-3/fixed/countVowels-minimal.js#L4-L22).
 
 Код працює. У способі написання цього коду можна поліпшити три речі, і для кожної з них є окремий крок.
 
@@ -61,7 +61,7 @@ export function countVowels(text) {
 }
 ```
 
-Джерело: [task-3/refactoring/step-1.js](../task-3/refactoring/step-1.js).
+Джерело: [task-3/refactoring/step-1.js](../../../../../task-3/refactoring/step-1.js).
 
 Цикл ("loop") залишається без змін. Перед наступним кроком запустіть тести.
 
@@ -85,7 +85,7 @@ export function countVowels(text) {
 }
 ```
 
-Джерело: [task-3/refactoring/step-2.js](../task-3/refactoring/step-2.js).
+Джерело: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
 Тут немає ні `i`, ні `<`, ні `.length`. Помилку на одиницю ("off-by-one error") із завдання 3 у цьому циклі неможливо написати.
 
@@ -113,7 +113,7 @@ export function countVowels(text) {
 }
 ```
 
-Джерело: [task-3/refactoring/step-3.js](../task-3/refactoring/step-3.js).
+Джерело: [task-3/refactoring/step-3.js](../../../../../task-3/refactoring/step-3.js).
 
 Тепер цикл читається майже як речення, яке він реалізує: для кожної літери тексту, якщо вона голосна, порахувати її.
 

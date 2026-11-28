@@ -11,7 +11,7 @@
 
 ## نقطهٔ شروع
 
-نسخهٔ اصلاح‌شدهٔ تابع («function») `countVowels` از [تمرین ۳](../task-3/README.md). هر هشت تست قبول می‌شوند.
+نسخهٔ اصلاح‌شدهٔ تابع («function») `countVowels` از [تمرین ۳](../../../../../task-3/README.md). هر هشت تست قبول می‌شوند.
 
 ```js
 export function countVowels(text) {
@@ -35,7 +35,7 @@ export function countVowels(text) {
 }
 ```
 
-منبع: [<span dir="ltr">task-3/fixed/countVowels-minimal.js</span>، خط‌های ۴ تا ۲۲](../task-3/fixed/countVowels-minimal.js#L4-L22).
+منبع: [<span dir="ltr">task-3/fixed/countVowels-minimal.js</span>، خط‌های ۴ تا ۲۲](../../../../../task-3/fixed/countVowels-minimal.js#L4-L22).
 
 کد کار می‌کند. سه چیز در شیوهٔ نوشتن آن می‌تواند بهتر شود، و هر کدام گام خودش را دارد.
 
@@ -61,7 +61,7 @@ export function countVowels(text) {
 }
 ```
 
-منبع: [task-3/refactoring/step-1.js](../task-3/refactoring/step-1.js).
+منبع: [task-3/refactoring/step-1.js](../../../../../task-3/refactoring/step-1.js).
 
 حلقه («loop») تغییری نکرده است. پیش از گام بعدی، تست‌ها را اجرا کنید.
 
@@ -85,7 +85,7 @@ export function countVowels(text) {
 }
 ```
 
-منبع: [task-3/refactoring/step-2.js](../task-3/refactoring/step-2.js).
+منبع: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
 نه `i` هست، نه `<` و نه `.length`. خطای off-by-one (یکی کم یا یکی زیاد) را که در تمرین ۳ بود، در این حلقه نمی‌توان نوشت.
 
@@ -113,7 +113,7 @@ export function countVowels(text) {
 }
 ```
 
-منبع: [task-3/refactoring/step-3.js](../task-3/refactoring/step-3.js).
+منبع: [task-3/refactoring/step-3.js](../../../../../task-3/refactoring/step-3.js).
 
 حالا حلقه تقریباً شبیه همان جمله‌ای خوانده می‌شود که این کد پیاده‌سازی می‌کند: برای هر حرفِ متن، اگر حرف صدادار است، آن را بشمار.
 

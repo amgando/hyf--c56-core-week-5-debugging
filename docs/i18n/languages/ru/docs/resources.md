@@ -36,7 +36,7 @@
 | [The `debugger` statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger), MDN | Справочник | |
 | [JavaScript error reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors), MDN | Справочник | Здесь можно найти незнакомое вам сообщение об ошибке ("error message"). |
 | [git bisect](https://git-scm.com/docs/git-bisect) | Документация | Бинарный поиск ("binary search") по вашим коммитам ("commits"). |
-| [fast-check](https://fast-check.dev/) | Библиотека | Тестирование на основе свойств ("property-based testing") для JavaScript. Входные данные ("input") выбирает компьютер. Пример смотрите в [toolbox.md](toolbox.md#let-the-computer-choose-the-input). |
+| [fast-check](https://fast-check.dev/) | Библиотека | Тестирование на основе свойств ("property-based testing") для JavaScript. Входные данные ("input") выбирает компьютер. Пример смотрите в [toolbox.md](toolbox.md#пусть-входные-данные-input-выбирает-компьютер). |
 | [Stryker Mutator](https://stryker-mutator.io/) | Инструмент | Мутационное тестирование ("mutation testing") для JavaScript. Оно тестирует ваши тесты. |
 | [Run and debug JavaScript applications with VS Code](https://www.youtube.com/watch?v=z2EsUIJKk6o), Burke Holland | Видео | Видео со страницы Debugging 5-й недели. |
 

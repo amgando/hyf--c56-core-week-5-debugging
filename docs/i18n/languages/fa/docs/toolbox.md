@@ -27,14 +27,14 @@
 این یک پیام خطاست، با بخش‌هایی که باید خواند و بخش‌هایی که باید نادیده گرفت. این خروجی Node.js برای نسخه‌ای از `countVowels` است که حلقه‌ای («loop») با شرط `i <= text.length` دارد و `text[i].toLowerCase()` را فراخوانی می‌کند:
 
 ```
-/home/you/countVowels.js:5
+file:///home/you/countVowels.js:5
     const letter = text[i].toLowerCase();
                            ^
 
 TypeError: Cannot read properties of undefined (reading 'toLowerCase')
-    at countVowels (/home/you/countVowels.js:5:28)
-    at Object.<anonymous> (/home/you/countVowels.js:15:13)
-    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at countVowels (file:///home/you/countVowels.js:5:28)
+    at file:///home/you/countVowels.js:15:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
 ```
 
 | بخش | چه چیزی به شما می‌گوید |
@@ -44,8 +44,8 @@ TypeError: Cannot read properties of undefined (reading 'toLowerCase')
 | `Cannot read properties of undefined` | چیزی `undefined` است، و کد سعی کرد از آن استفاده کند. |
 | `(reading 'toLowerCase')` | کد سعی کرد `.toLowerCase` را روی آن به کار ببرد. پس `text[i]` برابر `undefined` است. |
 | `at countVowels (...:5:28)` | تابع («function»)، خط (۵) و ستون (۲۸). |
-| `at Object.<anonymous> (...:15:13)` | خطی که `countVowels` را فراخوانی کرد. این همان <span dir="ltr">stack trace</span> است: این‌که برنامه چطور به آن‌جا رسید. |
-| `at Module._compile (node:internal...` | خط‌هایی که با `node:` شروع می‌شوند داخل Node.js هستند. نادیده‌شان بگیرید. |
+| `at file:///...:15:13` | خطی که `countVowels` را فراخوانی کرد. این همان <span dir="ltr">stack trace</span> است: این‌که برنامه چطور به آن‌جا رسید. |
+| `at ModuleJob.run (node:internal...` | خط‌هایی که با `node:` شروع می‌شوند داخل Node.js هستند. نادیده‌شان بگیرید. |
 
 پیام خطا نمی‌گوید چرا `text[i]` برابر `undefined` است. به شما می‌گوید کجا را نگاه کنید. این همان گام ۳ چرخه است که برایتان انجام شده.
 

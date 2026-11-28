@@ -36,7 +36,7 @@
 | [<span dir="ltr">The `debugger` statement</span>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger)، MDN | مرجع | |
 | [<span dir="ltr">JavaScript error reference</span>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors)، MDN | مرجع | پیام خطایی («<span dir="ltr">error message</span>») را که نمی‌شناسید این‌جا جست‌وجو کنید. |
 | [<span dir="ltr">git bisect</span>](https://git-scm.com/docs/git-bisect) | مستندات | جست‌وجوی دودویی («<span dir="ltr">binary search</span>») در میان <span dir="ltr">commit</span>‌هایتان. |
-| [fast-check](https://fast-check.dev/) | کتابخانه | تست مبتنی بر ویژگی («<span dir="ltr">property-based testing</span>») برای JavaScript. کامپیوتر ورودی‌ها («inputs») را انتخاب می‌کند. مثالش را در [toolbox.md](toolbox.md#let-the-computer-choose-the-input) ببینید. |
+| [fast-check](https://fast-check.dev/) | کتابخانه | تست مبتنی بر ویژگی («<span dir="ltr">property-based testing</span>») برای JavaScript. کامپیوتر ورودی‌ها («inputs») را انتخاب می‌کند. مثالش را در [toolbox.md](toolbox.md#بگذارید-کامپیوتر-ورودی-input-را-انتخاب-کند) ببینید. |
 | [<span dir="ltr">Stryker Mutator</span>](https://stryker-mutator.io/) | ابزار | تست جهش («<span dir="ltr">mutation testing</span>») برای JavaScript. تست‌های شما را تست می‌کند. |
 | [<span dir="ltr">Run and debug JavaScript applications with VS Code</span>](https://www.youtube.com/watch?v=z2EsUIJKk6o)، <span dir="ltr">Burke Holland</span> | ویدیو | ویدیویی که در صفحهٔ Debugging هفتهٔ ۵ آمده است. |
 

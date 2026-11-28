@@ -11,7 +11,7 @@
 
 ## Отправная точка
 
-Исправленная функция ("function") `countVowels` из [задания 3](../task-3/README.md). Все восемь тестов проходят.
+Исправленная функция ("function") `countVowels` из [задания 3](../../../../../task-3/README.md). Все восемь тестов проходят.
 
 ```js
 export function countVowels(text) {
@@ -35,7 +35,7 @@ export function countVowels(text) {
 }
 ```
 
-Исходный код: [task-3/fixed/countVowels-minimal.js, строки 4–22](../task-3/fixed/countVowels-minimal.js#L4-L22).
+Исходный код: [task-3/fixed/countVowels-minimal.js, строки 4–22](../../../../../task-3/fixed/countVowels-minimal.js#L4-L22).
 
 Код работает. В том, как он написан, можно улучшить три вещи, и у каждой свой шаг.
 
@@ -61,7 +61,7 @@ export function countVowels(text) {
 }
 ```
 
-Исходный код: [task-3/refactoring/step-1.js](../task-3/refactoring/step-1.js).
+Исходный код: [task-3/refactoring/step-1.js](../../../../../task-3/refactoring/step-1.js).
 
 Цикл ("loop") не меняется. Перед следующим шагом запустите тесты.
 
@@ -85,7 +85,7 @@ export function countVowels(text) {
 }
 ```
 
-Исходный код: [task-3/refactoring/step-2.js](../task-3/refactoring/step-2.js).
+Исходный код: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
 Здесь нет ни `i`, ни `<`, ни `.length`. В таком цикле ошибку на единицу ("off-by-one error") из задания 3 написать невозможно.
 
@@ -113,7 +113,7 @@ export function countVowels(text) {
 }
 ```
 
-Исходный код: [task-3/refactoring/step-3.js](../task-3/refactoring/step-3.js).
+Исходный код: [task-3/refactoring/step-3.js](../../../../../task-3/refactoring/step-3.js).
 
 Теперь цикл читается почти как предложение, которое он реализует: для каждой буквы текста, если она гласная, посчитать её.
 
