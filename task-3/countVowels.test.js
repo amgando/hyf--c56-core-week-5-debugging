@@ -30,7 +30,7 @@ describe("inputs that the assignment does not show", () => {
     expect(countVowels("data")).toBe(2);
   });
 
-  test  ("uppercase vowels are counted", () => {
+  test("uppercase vowels are counted", () => {
     expect(countVowels("HELLO")).toBe(2);
   });
 

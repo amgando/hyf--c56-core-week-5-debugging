@@ -20,7 +20,7 @@ export function countVowels(text) {
 }
 
 // Run this file directly to see the output: node task-3/countVowels.js
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (import.meta.main) {
   console.log('countVowels("hello"):', countVowels("hello"));
   console.log('countVowels("javascript"):', countVowels("javascript"));
   console.log('countVowels(""):', countVowels(""));
