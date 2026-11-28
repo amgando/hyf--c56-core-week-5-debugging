@@ -2,7 +2,7 @@
 
 > Bu sayfa bir makine çevirisidir. Ana dili Türkçe olan bir okur henüz gözden geçirmedi. Esas alınacak metin İngilizce metindir.
 
-Her hata ayıklama ("debugging") aracı sana görünürlük ("visibility") verir. Hiçbir araç bug'ı ("bug", yani yazılım hatası) senin yerine bulmaz. Aracı, aklındaki soruya göre seç.
+Her hata ayıklama ("debugging") aracı sana görünürlük ("visibility") verir. Hiçbir araç bug'ı (yazılım hatası) senin yerine bulmaz. Aracı, aklındaki soruya göre seç.
 
 ## Hangi soru için hangi araç
 
@@ -14,7 +14,7 @@ Her hata ayıklama ("debugging") aracı sana görünürlük ("visibility") verir
 | Değerler satır satır nasıl değişiyor? | Hata ayıklayıcıda Step Over ve Step Into | 4 |
 | Program bu satıra nasıl geldi? | Call Stack paneli | 3 |
 | Bu ifade ("expression") burada doğru mu? | Watch paneli ya da Debug Console | 4 |
-| Her seferinde yanlış sonuç veriyor mu? Düzeldi mi? | Bir test ("test") | 1, 6 |
+| Her seferinde yanlış sonuç veriyor mu? Düzeldi mi? | Bir test | 1, 6 |
 | Buna hangi değişiklik yol açtı? | `git diff`, `git bisect` | 3 |
 | Doğru sandığım ama doğru olmayan ne var? | Kodu ("code") satır satır yüksek sesle anlat | 4 |
 

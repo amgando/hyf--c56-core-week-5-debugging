@@ -45,7 +45,7 @@ Boyd'un fikri şu: çevrimi ne kadar hızlı döndüğün, tek turda verilen mü
 
 [PDCA](https://en.wikipedia.org/wiki/PDCA), planla, uygula, doğrula, önlem al demektir. Walter Shewhart geliştirdi, W. Edwards Deming de üretimde yaygınlaştırdı.
 
-Burada "önlem al" ("act") şu demek: doğrulama olumlu çıktıysa, değişikliği yeni standart yap. Kodda: testi ("test") sakla ve commit et.
+Burada "önlem al" ("act") şu demek: doğrulama olumlu çıktıysa, değişikliği yeni standart yap. Kodda: testi sakla ve commit et.
 
 ### DMAIC ve Six Sigma
 
@@ -69,7 +69,7 @@ Bunu 3. göreve uygularsak:
 3. Neden? Çünkü ödevdeki örneklerin hepsi küçük harf.
 4. Neden hiçbir test bunu bulmadı? Çünkü büyük harfli girdiyle yapılan bir test yoktu.
 
-İlk cevap sana düzeltmeyi verir. Son cevap ise bu türden bir sonraki bug'ı ("bug", yani yazılım hatası) önlemenin yolunu verir.
+İlk cevap sana düzeltmeyi verir. Son cevap ise bu türden bir sonraki bug'ı (yazılım hatası) önlemenin yolunu verir.
 
 ### A3
 
@@ -138,7 +138,7 @@ Sistem düşüncesi ("[systems thinking](https://en.wikipedia.org/wiki/Systems_t
 | Önceliklendirme | Her bug bugün düzeltilmeye değmez. Onu bırakmanın neye mal olacağını sor. |
 | Dilimleme | Bir parçası çözülebilecek kadar küçülene kadar sorunu farklı şekillerde dilimle: girdiye göre, adıma göre, fonksiyona ("function") göre. |
 
-Bazen bug'ın kendisi bir refactoring ("refactoring", yani kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme), kodu baştan elden geçirme ya da yeniden yazma yoluyla çözülebilir. Veri yapılarını yeniden düşünmek, sorunun büyük kısmını daha en baştan çözebilir. [refactoring.md](refactoring.md) dosyasında bir örnek var.
+Bazen bug'ın kendisi bir refactoring (kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme), kodu baştan elden geçirme ya da yeniden yazma yoluyla çözülebilir. Veri yapılarını yeniden düşünmek, sorunun büyük kısmını daha en baştan çözebilir. [refactoring.md](refactoring.md) dosyasında bir örnek var.
 
 ## Yazılım için geliştirilmiş yöntemler
 
@@ -160,6 +160,6 @@ David Agans, 2002'de [Debugging: The 9 Indispensable Rules](https://debuggingrul
 
 ### TRAFFIC
 
-Andreas Zeller, [Why Programs Fail](https://www.whyprogramsfail.com/) kitabını yazdı. Yöntemi TRAFFIC: sorunu takip et, onu yeniden oluştur, test case'i otomatikleştir ve sadeleştir, olası kaynakları bul, en olası kaynaklara odaklan, neden-sonuç zincirini izole et, kusuru düzelt.
+Andreas Zeller, [Why Programs Fail](https://www.whyprogramsfail.com/) kitabını yazdı. Yöntemi TRAFFIC: sorunu takip et, onu yeniden oluştur, test örneğini ("test case") otomatikleştir ve sadeleştir, olası kaynakları bul, en olası kaynaklara odaklan, neden-sonuç zincirini izole et, kusuru düzelt.
 
 Zeller, ana sayfanın 3. görev hakkında söylediklerine kesin adlar da veriyor. "Kusur", koddaki bir yanlışlıktır. Kod çalıştığında kusur bir "enfeksiyona" ("infection") yol açabilir: programın durumunda yanlış bir değer. Enfeksiyon çıktıya ulaşırsa bir "arıza" görürsün. 3. görevde `<=` kusuru her seferinde çalışır, ama durumu enfekte etmez, bu yüzden arıza olmaz.

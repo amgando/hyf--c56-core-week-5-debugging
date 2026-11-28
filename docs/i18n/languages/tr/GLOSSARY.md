@@ -6,14 +6,14 @@ This glossary fixes the Turkish word for each term, so that every Turkish page u
 |---|---|---|
 | debugging | hata ayıklama | Fixed compound. "hata" alone means error, never bug. |
 | debug (verb) | hata ayıklamak | "debug the tests" → "testlerde hata ayıklamak". VS Code option names stay English. |
-| bug | bug | Keep the English word. Apostrophe before suffixes: bug'ı, bug'lar, bug'ın. First use as on the main page: bug ("bug", yani yazılım hatası). Never "böcek" (insect). Never "hata" (that is error). |
+| bug | bug | Keep the English word. Apostrophe before suffixes: bug'ı, bug'lar, bug'ın. First use: bug (yazılım hatası). The Turkish word is the English word, so the English is not repeated in quotes (TRANSLATING.md, rule 4). Never "böcek" (insect). Never "hata" (that is error). |
 | debugger | hata ayıklayıcı | |
 | code | kod | |
 | repository | repo | Treated as a Turkish word, no apostrophe: repoda, repodaki, repoyla (as on the main page). Not "depo". |
 | function | fonksiyon | |
-| test | test | Turkish word, no apostrophe: testi, testler, testini. |
+| test | test | Turkish word, no apostrophe: testi, testler, testini. No gloss. The Turkish word is the English word, so the English is not repeated in quotes (TRANSLATING.md, rule 4). |
 | test file | test dosyası | |
-| test case | test case | Stays English, with apostrophe: test case'i. "senaryo" is reserved for reproduction, and "durum" is state. |
+| test case | test örneği | First use on a page: test örneği ("test case"). Forms: test örneğini, test örnekleri. "senaryo" is reserved for reproduction, and "durum" is state. |
 | input | girdi | |
 | output | çıktı | |
 | error | hata | Different word from bug. "stop with an error" → "hatayla durmak" (main page). |
@@ -67,7 +67,7 @@ This glossary fixes the Turkish word for each term, so that every Turkish page u
 | set state artificially | programın durumunu elle değiştirmek | As on the main page. Not "yapay bir durum". |
 | encapsulate | kapsüllemek | |
 | abstraction | soyutlama | |
-| implementation details | implementasyon ayrıntıları | As on the main page. |
+| implementation details | iç işleyiş ayrıntıları | As on the main page. Not implementasyon: a loanword a beginner may not know. |
 | systems thinking | sistem düşüncesi | |
 | way of thinking | düşünme biçimi | As on the main page. |
 | posture | bir soruna yaklaşma tarzı | As on the main page. Not "duruş" or "tutum", which can read as a political or moral position. |
@@ -102,7 +102,7 @@ This glossary fixes the Turkish word for each term, so that every Turkish page u
 | braces | süslü parantez | |
 | breakpoint | kesme noktası | Word used in Microsoft's Turkish docs. Not "kırılma noktası" (turning point). |
 | conditional breakpoint | koşullu kesme noktası | |
-| logpoint | logpoint | Stays English. First use: logpoint ("logpoint"), programı durdurmadan mesaj yazdıran nokta. |
+| logpoint | logpoint | Stays English. First use: logpoint (programı durdurmadan mesaj yazdıran nokta). The Turkish word is the English word, so the English is not repeated in quotes (TRANSLATING.md, rule 4). |
 | `debugger;` statement | `debugger;` deyimi | |
 | stack trace | yığın izi | First use: yığın izi ("stack trace"). Turkish developers also say "stack trace". |
 | call stack | çağrı yığını | The panel name stays English: "Call Stack paneli". |
@@ -131,7 +131,7 @@ This glossary fixes the Turkish word for each term, so that every Turkish page u
 | frontend | frontend | Stays English. |
 | documentation | dokümantasyon | |
 | proof | kanıt | "Amaç: kanıt." |
-| refactoring / refactor | refactoring / refactor etmek | Stays English. First use: refactoring ("refactoring"), yani kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirmek. Apostrophe: refactoring'den. "yeniden yapılandırma" also means debt restructuring; do not use it. |
+| refactoring / refactor | refactoring / refactor etmek | Stays English. First use: refactoring (kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme). The Turkish word is the English word, so the English is not repeated in quotes (TRANSLATING.md, rule 4). Apostrophe: refactoring'den. "yeniden yapılandırma" also means debt restructuring; do not use it. |
 | Extract Function | Extract Function | Stays English (name of a refactoring in Fowler's catalogue). |
 | rewrite | yeniden yazmak | As on the main page. |
 | overhaul | baştan elden geçirmek | |

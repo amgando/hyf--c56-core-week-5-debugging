@@ -30,7 +30,7 @@ This glossary fixes the Persian word for each term on every page; "Main page" in
 | reproduce (a bug) | بازتولید کردن | Main page. To make the bug happen again, on purpose. |
 | reproduction | نمونهٔ بازتولید | Main page. The case you keep, often a test. Not the act: «نمونهٔ بازتولید را کوچک‌تر کنید». |
 | minimal reproduction | کوچک‌ترین نمونهٔ بازتولید | Built from the row above. |
-| intermittent | متناوب | Main page, with the gloss «گاهی قطع، گاهی وصل». |
+| intermittent | گاه‌به‌گاه | Main page, with the gloss «گاهی قطع، گاهی وصل». Not متناوب: in technical Persian it means periodic, as in جریان متناوب. |
 | non-deterministic | غیرقطعی | Main page. |
 | fuzzing, to fuzz | fuzzing، «fuzz» کردن | Stays English. Main page. |
 | hypothesis | فرضیه | Main page. Not فرض, which is assumption. |
@@ -110,7 +110,7 @@ This glossary fixes the Persian word for each term on every page; "Main page" in
 | `debugger;` statement | دستور `debugger;` | |
 | statement | دستور | Main page: «دستور console.log». Not فرمان. |
 | command (in the terminal) | فرمان | Main page: «فرمان npm test». Not دستور. |
-| stack trace | ردیابی پشته | English at first use. |
+| stack trace | stack trace | Stays English. At its first use on a page, the plain gloss (فهرست فراخوانی‌ها) follows it. Not ردیابی پشته: ردیابی is the act of tracking. |
 | call stack | پشتهٔ فراخوانی | The panel name Call Stack stays English. |
 | watch, Watch panel | پنل Watch | Stays English. Not "What to watch for" (see Fixed phrases), not "only watching" («فقط نگاه کردن»). |
 | step over | Step Over | Stays English (button). Runs the line without going into the functions it calls. |
@@ -164,7 +164,7 @@ This glossary fixes the Persian word for each term on every page; "Main page" in
 | commit message | پیام commit | |
 | bug report | گزارش باگ | |
 | undo (a change) | پس گرفتن | «تغییر را پس بگیرید». Not برگرداندن, which is return. |
-| paste | جای‌گذاری کردن | |
+| paste | paste، paste کردن | Stays English, like commit کردن. Not جای‌گذاری کردن: on its own it reads as substitute. |
 | refactoring, refactor | بازآرایی کد، بازآرایی کردن | English at first use. Developers also say ریفکتور; use بازآرایی in text. Not بازسازی (overhaul). |
 | Extract Function | Extract Function | Stays English (name of a refactoring). |
 | overhaul | بازسازی اساسی | frameworks.md. |

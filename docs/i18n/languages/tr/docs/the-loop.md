@@ -6,7 +6,7 @@
 
 ## 1. adım: Reproduce (yeniden oluştur)
 
-Amaç: bug'ı ("bug", yani yazılım hatası) en küçük girdiyle ("input") her seferinde ortaya çıkarmak.
+Amaç: bug'ı (yazılım hatası) en küçük girdiyle ("input") her seferinde ortaya çıkarmak.
 
 Sorman gereken sorular:
 
@@ -17,7 +17,7 @@ Sorman gereken sorular:
 
 Nasıl yapılır:
 
-- Yeniden oluşturma senaryosunu ("reproduction") bir test ("test") olarak yaz. Test, bilgisayarın senin yerine çalıştırdığı bir yeniden oluşturma senaryosudur.
+- Yeniden oluşturma senaryosunu ("reproduction") bir test olarak yaz. Test, bilgisayarın senin yerine çalıştırdığı bir yeniden oluşturma senaryosudur.
 - Test yazmak fazla geliyorsa en küçük script'i yaz: tek bir çağrı, tek bir `console.log`.
 
 Dikkat etmen gerekenler:
@@ -96,7 +96,7 @@ Kurallar:
 - Değişiklik işe yaramazsa onu geri al. İşe yaramayan bir değişikliğin üstüne ikinci bir değişiklik koyma.
 - Sonucu değil, nedeni düzelt. Bir toplam 1 farkla yanlışsa düzeltme `total - 1` değildir.
 
-Bazen doğru düzeltme küçük değildir. Kodun yapısı belli bir tür bug'ın ortaya çıkmasını kolaylaştırıyorsa yapıyı değiştir. [3. görevdeki](../task-3/README.md#an-aside-refactoring) refactoring ("refactoring", yani kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme) hakkındaki ara nota bak. Refactor etmeye ancak güvenilir testlerin olduğunda başlarsın.
+Bazen doğru düzeltme küçük değildir. Kodun yapısı belli bir tür bug'ın ortaya çıkmasını kolaylaştırıyorsa yapıyı değiştir. [3. görevdeki](../task-3/README.md#an-aside-refactoring) refactoring (kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme) hakkındaki ara nota bak. Refactor etmeye ancak güvenilir testlerin olduğunda başlarsın.
 
 Dikkat etmen gerekenler:
 

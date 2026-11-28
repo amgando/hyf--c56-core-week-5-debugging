@@ -10,7 +10,7 @@ Tüm bağlantılar 26 Kasım 2026'da denendi.
 |---|---|---|
 | [A debugging manifesto](https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/), Julia Evans | Makale, 5 dakika | Hata ayıklamada ("debugging") iyi olan birinin tavrını anlatan kısa bir cümle listesi. |
 | [Python Tutor for JavaScript](https://pythontutor.com/javascript.html) | Araç | Küçük bir fonksiyonu ("function") yapıştır ve her adımı bir resim olarak gör: değişkenler, döngü ("loop"), çağrı yığını ("call stack"). 3. görevdeki fonksiyonla dene. |
-| [Debug code with Visual Studio Code](https://code.visualstudio.com/docs/debugtest/debugging) | Dokümantasyon | Resmî sayfa. Koşullu kesme noktalarını ("conditional breakpoints") ve logpoint'leri ("logpoints"), yani programı durdurmadan mesaj yazdıran noktaları da anlatıyor. |
+| [Debug code with Visual Studio Code](https://code.visualstudio.com/docs/debugtest/debugging) | Dokümantasyon | Resmî sayfa. Koşullu kesme noktalarını ("conditional breakpoints") ve logpoint'leri, yani programı durdurmadan mesaj yazdıran noktaları da anlatıyor. |
 
 ## Yöntem
 
@@ -32,7 +32,7 @@ Tüm bağlantılar 26 Kasım 2026'da denendi.
 | [Node.js debugging in VS Code](https://code.visualstudio.com/docs/nodejs/nodejs-debugging) | Dokümantasyon | Node.js için ayrıntılar. |
 | [Debugging Node.js](https://nodejs.org/en/learn/getting-started/debugging) | Dokümantasyon | Node.js hata ayıklayıcısının ("debugger") VS Code olmadan nasıl çalıştığı. |
 | [Debug JavaScript in Chrome DevTools](https://developer.chrome.com/docs/devtools/javascript) | Öğretici | Aynı hata ayıklayıcı, tarayıcıda. Frontend haftalarında kullanacaksın. |
-| [Debugging tests in Vitest](https://vitest.dev/guide/debugging) | Dokümantasyon | Bir testi ("test") hata ayıklayıcıyla çalıştırmanın yolu. |
+| [Debugging tests in Vitest](https://vitest.dev/guide/debugging) | Dokümantasyon | Bir testi hata ayıklayıcıyla çalıştırmanın yolu. |
 | [The `debugger` statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger), MDN | Başvuru kaynağı | |
 | [JavaScript error reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors), MDN | Başvuru kaynağı | Tanımadığın bir hata mesajını ("error message") burada ara. |
 | [git bisect](https://git-scm.com/docs/git-bisect) | Dokümantasyon | Commit'lerin arasında ikili arama ("binary search"). |
@@ -45,7 +45,7 @@ Tüm bağlantılar 26 Kasım 2026'da denendi.
 | Kaynak | Tür | Notlar |
 |---|---|---|
 | [How to create a minimal, reproducible example](https://stackoverflow.com/help/minimal-reproducible-example), Stack Overflow | Kılavuz | Çevrimin ("the loop") 1. adımı. Soru soranlar için yazılmış. |
-| [How to Report Bugs Effectively](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html), Simon Tatham | Makale | Bir bug'ı ("bug", yani yazılım hatası) başka birine nasıl anlatacağını ele alan standart metin. |
+| [How to Report Bugs Effectively](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html), Simon Tatham | Makale | Bir bug'ı (yazılım hatası) başka birine nasıl anlatacağını ele alan standart metin. |
 | [Rubber duck debugging](https://rubberduckdebugging.com/) | Web sitesi | Kodunu bir ördeğe anlat. |
 
 ## Bu repodaki ("repository") bug'lar

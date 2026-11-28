@@ -43,7 +43,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | Check (step 6), check | تحقَّق؛ التحقّق | Main page. Step name stays English: "6. Check (تحقَّق)". Never التحكّم (control). Bug 7, "the check changes the thing it checks", uses the same word. |
 | code | كود | Main page. Not شيفرة: it suggests a cipher, and a razor blade in Levantine and Iraqi speech. |
 | column | العمود | The column number in an error message. |
-| command | الأمر | Main page. The command itself stays English. |
+| command | الأمر | Main page. The command itself stays English. Only for terminal commands such as `npm test`. `console.log` is a function: الدالّة `console.log`. |
 | comment (in code) | تعليق | |
 | commit (verb) | سجّل التغيير في Git | Main page loop diagram. Never نفّذ commit. |
 | commit (noun), commits, commit message | commit؛ التغييرات المسجّلة في Git؛ رسالة commit | The noun stays English. "Binary search through your commits" = بحث ثنائي عبر التغييرات المسجّلة في Git ("commits"). |
@@ -74,7 +74,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | error | خطأ | What JavaScript throws, as in رسالة الخطأ. Never used for bug. "It stopped with `TypeError`" = توقّف بالخطأ `TypeError`. |
 | error message | رسالة الخطأ | Main page. |
 | estimation (Agile) | تقدير الوقت | Always with الوقت: bare التقدير is the grade in bug 6. |
-| expected (result, value) | النتيجة المتوقّعة؛ القيمة المتوقّعة | Main page. What must come out, from the assignment or the spec. Always with النتيجة or القيمة. Same root as توقّع (prediction): never write the noun توقّع for an expected value. The State sentence keeps the main page verb: توقّعتُ X. Code that "expects a number" = ينتظر عدداً. |
+| expected (result, value) | النتيجة المتوقّعة؛ القيمة المتوقّعة | Main page. What must come out, from the assignment or the spec. Always with النتيجة or القيمة. The prediction is تنبّؤ, from another root, so the two never share a word. The State sentence keeps the main page verb: توقّعتُ X. Code that "expects a number" = ينتظر عدداً. |
 | experiment | تجربة | Main page method table. "Try" = جرّب. |
 | expert, novice | الخبير، المبتدئ | |
 | expression | تعبير | |
@@ -135,8 +135,8 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | plan (Pólya, PDCA) | خطّط | Main page method tables. |
 | postmortem | مراجعة ما بعد الحادث | Never the literal تشريح الجثة (an autopsy). Give the English beside it at first use. |
 | posture | أسلوب تتعامل به مع المشكلات | Main page. Never موقف: a political or moral position. |
-| Predict (step 4) | توقَّع | Main page. Step name stays English: "4. Predict (توقَّع)". |
-| prediction | توقّع | Main page. What you say a value will be, before you look. Never النتيجة المتوقّعة. If the main page changes this word in a later revision, change it here too. |
+| Predict (step 4) | تنبَّأ | Main page. Step name stays English: "4. Predict (تنبَّأ)". The verb takes بـ: تنبَّأ بما ستُظهره التجربة. |
+| prediction | تنبّؤ | Main page. What you say a value will be, before you look. Not توقّع: that root is for expected (النتيجة المتوقّعة، توقّعتُ). Forms: تنبّؤك، تنبّؤاً، التنبّؤ. |
 | prioritization | ترتيب الأولويات | |
 | production | بيئة الإنتاج | Where real users run the system. Do not let it blur with إعادة الإنتاج (reproduce). |
 | profiling | تحليل الأداء | |
@@ -194,7 +194,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | value | قيمة | |
 | variable | متغيّر | |
 | version | نسخة | A version of a file or of the code. A Node.js version = الإصدار (main page). |
-| visibility | رؤية ما يحدث | Main page. Being able to see what the running program does. Never bare الرؤية: eyesight, or a vision for the future. |
+| visibility | رؤية ما يحدث | Main page. Being able to see what the running program does. Never bare الرؤية: eyesight, or a vision for the future. After a verb (change it, get more, gain and keep it), write a plain verb instead: ما تراه، أن ترى ما يحدث. |
 | vowel | حرف علّة (الجمع: حروف العلّة) | علّة here is the grammar term. Never use علّة for bug. |
 | watch (Watch panel) | المراقبة | The panel name Watch stays English. "Add `text[i]` to the Watch panel" = أضِف `text[i]` إلى لوحة Watch. "Only watching" = تراقب فقط. |
 | wrong result | نتيجة خاطئة | Main page. |
@@ -210,7 +210,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 - Names of methods: How to Solve It, OODA loop, PDCA, DMAIC, Six Sigma, Five whys, A3, 8D, Kepner-Tregoe, Ishikawa, CMMI, Causal Analysis and Resolution, TRAFFIC, Agile, Extract Function, Heisenbug, Delta debugging.
 - Names of tools and organizations: VS Code, Node.js, npm, Vitest, Git, Chrome, fast-check, Stryker Mutator, Python Tutor, MDN, HackYourFuture, Motorola, Toyota, Ford, Google.
 - Titles of books, articles, courses and week 5 pages: Problem solving, Basic algorithms, Logging, Debugging, Unit testing, AI, code quality & hallucinations, and the assignment title "Debug and Fix the Logic".
-- The step names Reproduce, State, Locate, Predict, Fix, Check. In a table, the Arabic gloss follows in brackets, as on the main page: 1. Reproduce (أعِد إنتاج الخطأ البرمجي)، 2. State (صِف)، 3. Locate (حدِّد الموضع)، 4. Predict (توقَّع)، 5. Fix (أصلِح)، 6. Check (تحقَّق).
+- The step names Reproduce, State, Locate, Predict, Fix, Check. In a table, the Arabic gloss follows in brackets, as on the main page: 1. Reproduce (أعِد إنتاج الخطأ البرمجي)، 2. State (صِف)، 3. Locate (حدِّد الموضع)، 4. Predict (تنبَّأ)، 5. Fix (أصلِح)، 6. Check (تحقَّق).
 
 ## Fixed phrases
 

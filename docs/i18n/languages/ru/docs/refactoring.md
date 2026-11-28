@@ -35,7 +35,7 @@ export function countVowels(text) {
 }
 ```
 
-Исходный код: [task-3/fixed/countVowels-minimal.js, строки кода с 4 по 22](../task-3/fixed/countVowels-minimal.js#L4-L22).
+Исходный код: [task-3/fixed/countVowels-minimal.js, строки 4–22](../task-3/fixed/countVowels-minimal.js#L4-L22).
 
 Код работает. В том, как он написан, можно улучшить три вещи, и у каждой свой шаг.
 

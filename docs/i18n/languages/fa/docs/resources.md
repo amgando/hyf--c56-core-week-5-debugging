@@ -9,7 +9,7 @@
 | منبع | نوع | چرا |
 |---|---|---|
 | [<span dir="ltr">A debugging manifesto</span>](https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/)، <span dir="ltr">Julia Evans</span> | مقاله، ۵ دقیقه | فهرستی کوتاه از جمله‌هایی دربارهٔ نگرش کسی که خوب اشکال‌زدایی («debugging») می‌کند. |
-| [<span dir="ltr">Python Tutor for JavaScript</span>](https://pythontutor.com/javascript.html) | ابزار | یک تابع («function») کوچک را جای‌گذاری کنید و هر گام اجرا را به شکل تصویر ببینید: متغیرها، حلقه («loop»)، پشتهٔ فراخوانی («<span dir="ltr">call stack</span>»). آن را با تابع تمرین ۳ امتحان کنید. |
+| [<span dir="ltr">Python Tutor for JavaScript</span>](https://pythontutor.com/javascript.html) | ابزار | یک تابع («function») کوچک را paste کنید و هر گام اجرا را به شکل تصویر ببینید: متغیرها، حلقه («loop»)، پشتهٔ فراخوانی («<span dir="ltr">call stack</span>»). آن را با تابع تمرین ۳ امتحان کنید. |
 | [<span dir="ltr">Debug code with Visual Studio Code</span>](https://code.visualstudio.com/docs/debugtest/debugging) | مستندات | صفحهٔ رسمی. نقطه‌های توقف شرطی («<span dir="ltr">conditional breakpoints</span>») و <span dir="ltr">Logpoint</span>‌ها (نقطه‌هایی که پیامی چاپ می‌کنند و برنامه را نگه نمی‌دارند) را هم در بر می‌گیرد. |
 
 ## روش
@@ -54,7 +54,7 @@
 |---|---|---|
 | [<span dir="ltr">Off-by-one error</span>](https://en.wikipedia.org/wiki/Off-by-one_error)، Wikipedia | مقاله | تمرین ۳، باگ ۱ و باگ ۲ |
 | [<span dir="ltr">The Floating-Point Guide</span>](https://floating-point-gui.de/) | وب‌سایت | باگ ۸ |
-| [Heisenbug](https://en.wikipedia.org/wiki/Heisenbug)، Wikipedia | مقاله | باگ‌های متناوب («intermittent») و باگ‌های دیگری که نام دارند |
+| [Heisenbug](https://en.wikipedia.org/wiki/Heisenbug)، Wikipedia | مقاله | باگ‌های گاه‌به‌گاه («intermittent») و باگ‌های دیگری که نام دارند |
 | [<span dir="ltr">Delta debugging</span>](https://en.wikipedia.org/wiki/Delta_debugging)، Wikipedia | مقاله | این‌که کامپیوتر چطور می‌تواند نمونهٔ بازتولید («reproduction») را برایتان کوچک‌تر کند |
 
 ## حوزه‌های دیگر

@@ -78,7 +78,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | five whys | метод «п'ять чому» ("five whys") | |
 | fix (noun; verb) | виправлення; виправити | Step name **Fix** stays English. "Correction" (8D, A3, TRAFFIC) is also «виправлення». |
 | floating point | число з рухомою комою ("floating point") | Ukrainian standard term. Flag: not «з плаваючою комою» or «з плаваючою точкою»: Russian pattern. |
-| folder | папка | Folder names stay English. |
+| folder | тека | Folder names stay English. Not «папка»: a borrowing from Russian. |
 | frontend | фронтенд | |
 | function | функція ("function") | As on the main page. |
 | fuzzing | фазинг ("fuzzing") | As on the main page: «фазити» програму означає закидати її великою кількістю випадкових вхідних даних. |
@@ -114,7 +114,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | method names | OODA loop, PDCA, DMAIC, Six Sigma, 8D, A3, CMMI, TRAFFIC, Agile, Kepner-Tregoe, Causal Analysis and Resolution | Stays English. |
 | milestone | етап | As on the main page: «п'ять етапів». |
 | minimal reproduction | мінімальний сценарій відтворення | The Stack Overflow title "How to create a minimal, reproducible example" stays English. |
-| mindset, way of thinking | спосіб мислення | As on the main page. |
+| mindset | настанова мислення | As on the main page. Not «склад розуму»: it suggests an inborn temperament. |
 | mistake (in the code) | хиба | As on the main page. "Who made the mistake?": «хто помилився?». Keep the noun «помилка» for "error". |
 | model of the code ("your own model of the code") | уявлення про код | |
 | mutation testing | мутаційне тестування ("mutation testing") | |
@@ -126,7 +126,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | orient (OODA) | зорієнтуватися в ситуації | From TRANSLATING.md. Not «повернутися в бік». |
 | output (of a function) | результат | "Correct output doesn't prove correct code": «правильний результат не доводить, що код правильний». |
 | output (printed in the terminal) | вивід | "The output of Node.js": «вивід Node.js». |
-| overhaul | капітальна переробка | |
+| overhaul | капітальна перебудова | Not «переробка»: it means processing or recycling. |
 | page; main page | сторінка; головна сторінка | |
 | pass and fail (of a test) | проходить; не проходить | As on the main page: «тест проходить», «тести, які не пройшли». Not the spoken «падає». |
 | pass (one time around a loop) | прохід | "In one pass": «за один прохід». Not the test meaning. |
@@ -150,7 +150,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | repository | репозиторій ("repository") | As on the main page. |
 | resource types (resources.md) | стаття; книжка; онлайн-книжка; зін ("zine"); інструмент; документація; довідник; навчальний посібник; посібник; бібліотека; відео; вебсайт; лекція й конспект; інтерактивний ресурс | Article, Book, Online book, Zine, Tool, Documentation, Reference, Tutorial, Guide, Library, Video, Website, Lecture and notes, Interactive. «Книжка» as on the main page. |
 | rewrite | переписати; переписаний код | As on the main page. |
-| rollback | відкат до попередньої версії ("rollback") | Flag: bare «відкат» is also slang for a kickback (a bribe). Always write «до попередньої версії». |
+| rollback | повернення до попередньої версії ("rollback") | Not «відкат»: a Russianism, and slang for a kickback (a bribe). |
 | root cause | першопричина ("root cause") | 8D step D4: «Знайти першопричину». |
 | rubber duck debugging | метод гумової качечки ("rubber duck debugging") | "Rubber duck": «гумова качечка». |
 | run (noun) | запуск | "A good run and a bad run": «вдалий запуск і невдалий запуск». |
@@ -161,7 +161,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | set state artificially | задати стан штучно | As on the main page: вручну змінити значення в запущеній програмі. Not «штучна умова». |
 | shared reference | спільне посилання ("shared reference") | Bug 5: two variables point to one array. Flag: «посилання» is also "link"; context decides. |
 | shrinking | "shrinking" (зменшення контрприкладу) | Stays English, with the description at first use. fast-check output `Shrunk` stays English. |
-| slicing (Agile) | нарізання ("slicing") | "Slice the problem": «розрізати проблему на частини». |
+| slicing (Agile) | розбиття на частини ("slicing") | "Slice the problem": «розбивати проблему на частини». Not «нарізання»: it sounds like cooking. |
 | solution | розв'язок | Folder `solutions/` stays English. Flag: not «рішення», which is "decision". |
 | spec | специфікація | Not in the seven pages. For later pages. |
 | special case | окремий випадок | |
@@ -194,6 +194,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | version | версія | "A version that works": «версія, яка працює». |
 | visibility | видимість ("visibility") | As on the main page. Being able to see what the running program does. Flag: not «зір», not «бачення». |
 | vowel | голосна | |
+| way of thinking | спосіб мислення | As on the main page. |
 | watch (watch expression) | вираз для відстеження | Panel name **Watch** stays English. The verb in prose: "only watching" is «лише спостерігати»; "watch for a crash" is «стежити». |
 | week 5; task 3; bug 1 | 5-й тиждень; завдання 3; баг 1 | As on the main page: «5-го тижня», «завдання 3». |
 | wrong (result, value) | хибний | As on the main page: «хибний результат». |

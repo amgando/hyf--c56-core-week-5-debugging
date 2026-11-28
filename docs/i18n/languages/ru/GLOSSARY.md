@@ -107,13 +107,13 @@ This glossary fixes the Russian word for each term, so that every Russian page u
 | input | входные данные | As in ru/README.md. "an input that fails": входные данные, на которых код даёт неверный результат. Not the input itself failing. |
 | intermittent | плавающий | As in ru/README.md. See floating point. |
 | internal state | внутреннее состояние | As in ru/README.md. |
-| is / is not (Kepner-Tregoe) | есть / нет | Column headings «Есть» and «Нет». |
+| is / is not (Kepner-Tregoe) | да / нет | Column headings «Да» and «Нет». Not «есть»: it means exists, and does not fit every row. |
 | item | элемент | |
 | iteration | итерация | One pass of a code loop. task-3 "the extra pass through the loop": лишняя итерация цикла. |
 | label (in `console.log`) | подпись | Not «метка»: in JavaScript a «метка» is a label statement. |
 | letter | буква | |
 | library | библиотека | |
-| line (of code) | строка кода | Always «строка кода», never bare «строка»: bare «строка» is string. |
+| line (of code) | строка кода | «строка кода» in running text. Beside a number, plain «строка»: «строка 5», «строки 4–22», «номер строки». The number rules out string. |
 | link | ссылка | Same word as a JavaScript reference. The context separates them. |
 | list | список | |
 | Locate (step 3) | Locate | stays English. Gloss at first use on a page: (найдите место). Step 3 in prose: «поиск места», as in ru/README.md. Do not switch to «локализовать». |
@@ -175,7 +175,7 @@ This glossary fixes the Russian word for each term, so that every Russian page u
 | set state artificially | вручную задать состояние | As in ru/README.md. Not "artificial condition". |
 | shared reference | общая ссылка: две переменные ссылаются на один массив | No settled Russian word: keep "shared reference" beside it. Bug type 5 reads «два имени для одного массива». |
 | shrinking | уменьшение контрпримера | No settled Russian word: keep "shrinking" beside it. |
-| slicing (Agile) | нарезка | |
+| slicing (Agile) | разбиение на части | Verb: «разбивайте на части». Not «нарезка»: it sounds like sliced food. |
 | smallest change | минимальное изменение | As in ru/README.md. |
 | smallest input | минимальные входные данные | As in ru/README.md. |
 | solution | решение | The folder name `solutions/` stays English. |

@@ -16,7 +16,7 @@ Bu repo ("repository"), HackYourFuture Core programı 5. hafta ödevinin 3. gör
 |---|---|---|
 | 1 | Bu sayfa | 10 dakika |
 | 2 | [task-3/](task-3/README.md): çevrimle yapılmış 3. görev | 30 dakika |
-| 3 | [bug-zoo/](bug-zoo/README.md): bulup düzelteceğin sekiz bug ("bug", yani yazılım hatası) | 1 ila 2 saat |
+| 3 | [bug-zoo/](bug-zoo/README.md): bulup düzelteceğin sekiz bug (yazılım hatası) | 1 ila 2 saat |
 | 4 | [docs/the-loop.md](docs/the-loop.md): her adımın ayrıntısı | 15 dakika |
 | 5 | [docs/toolbox.md](docs/toolbox.md): araçlar ve takıldığında ne yapacağın | 15 dakika |
 | 6 | [docs/frameworks.md](docs/frameworks.md): başka alanlardaki aynı çevrim | 15 dakika |
@@ -31,7 +31,7 @@ npm install
 npm test
 ```
 
-`npm test` 14 başarısız test ("test") gösterir. Böyle olması gerekiyor. Her başarısız test, bulman gereken bir bug.
+`npm test` 14 başarısız test gösterir. Böyle olması gerekiyor. Her başarısız test, bulman gereken bir bug.
 
 | Komut | Ne çalıştırır |
 |---|---|
@@ -54,7 +54,7 @@ Sistem düşüncesi ("[systems thinking](https://en.wikipedia.org/wiki/Systems_t
 
 Çalışmayan ya da garip bir ses çıkaran bir arabada olduğun son anı düşün. Şimdi yanında iyi bir tamircinin olduğunu hayal et. Ne yapardı? Öylece ellerini havaya kaldırıp pes etmezdi. Büyük ihtimalle kaputu açardı ya da senden bir test yapmanı isterdi: anahtarı yeniden çevir, frene sert bas. Bunların her biri, bir şeyi değiştirmeden önce daha fazlasını görmenin bir yolu.
 
-İyi sistemler, tasarımları gereği iç durumlarını ("internal state") gizler. Motoru kaputun altında olan arabalar da böyledir, iç karmaşıklığı ve implementasyon ayrıntılarını kapsülleyen ve bunların etrafına soyutlamalar kuran programlar da. (Kapsüllemek ("encapsulate"), bir şeyi içi görünmeyecek şekilde sarmalamaktır. Soyutlama ("abstraction") ise karmaşık bir iç yapının basit bir dış yüzüdür; nasıl çalıştığını bilmeden çağırabildiğin bir fonksiyon gibi.) Bir şeyin bozulduğu gün, görmen gereken şey gizlidir.
+İyi sistemler, tasarımları gereği iç durumlarını ("internal state") gizler. Motoru kaputun altında olan arabalar da böyledir, iç karmaşıklığı ve iç işleyiş ayrıntılarını kapsülleyen ve bunların etrafına soyutlamalar kuran programlar da. (Kapsüllemek ("encapsulate"), bir şeyi içi görünmeyecek şekilde sarmalamaktır. Soyutlama ("abstraction") ise karmaşık bir iç yapının basit bir dış yüzüdür; nasıl çalıştığını bilmeden çağırabildiğin bir fonksiyon gibi.) Bir şeyin bozulduğu gün, görmen gereken şey gizlidir.
 
 Hata ayıklama araçları tam olarak bunun için var. Programının kaputunu açarlar:
 

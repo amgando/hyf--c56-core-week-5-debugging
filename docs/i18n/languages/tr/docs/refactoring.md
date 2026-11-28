@@ -6,7 +6,7 @@
 
 İki kural var.
 
-1. Önce testler ("test"). Yalnızca çalışan ve testleri geçen kodu refactor et. Yeni kodun hâlâ eski kodla aynı şeyi yapıp yapmadığını testler söyler. Testler olmadan içinden çıkılmaz bir karmaşaya düşebilirsin.
+1. Önce testler. Yalnızca çalışan ve testleri geçen kodu refactor et. Yeni kodun hâlâ eski kodla aynı şeyi yapıp yapmadığını testler söyler. Testler olmadan içinden çıkılmaz bir karmaşaya düşebilirsin.
 2. Tek bir küçük değişiklik yap, sonra testleri çalıştır. Bir test başarısız olursa nedeni son değişikliktir. Onu geri al ve daha küçük bir değişiklik dene.
 
 ## Başlangıç noktası
@@ -119,7 +119,7 @@ Döngü artık neredeyse uyguladığı cümle gibi okunuyor: metnin her harfi i�
 
 ## Doğrulama
 
-Aynı sekiz test case, üç adımın her birinde çalışır.
+Aynı sekiz test örneği ("test case"), üç adımın her birinde çalışır.
 
 ```bash
 npm run task3:refactoring
@@ -130,10 +130,10 @@ npm run task3:refactoring
       Tests  24 passed (24)
 ```
 
-Sekiz test case, üç sürüm, 24 sonuç. Hiçbiri değişmedi.
+Sekiz test örneği, üç sürüm, 24 sonuç. Hiçbiri değişmedi.
 
 ## Ne zaman refactor etmemelisin
 
-- Bir test başarısız oluyor. Önce bug'ı ("bug", yani yazılım hatası) düzelt.
+- Bir test başarısız oluyor. Önce bug'ı (yazılım hatası) düzelt.
 - Kodun testi yok. Önce testleri yaz.
 - Bir bug düzeltmesinin ortasındasın. Düzeltmeyi bitir, testlerin geçtiğini gör, sonra refactor et.
