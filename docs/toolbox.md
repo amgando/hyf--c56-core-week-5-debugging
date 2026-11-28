@@ -25,14 +25,14 @@ For the first week or two, spend at least 30 long seconds reading every error me
 Here is one error message, with the parts to read and the parts to ignore. It's the output of Node.js for a version of `countVowels` that has the loop `i <= text.length` and calls `text[i].toLowerCase()`:
 
 ```
-/home/you/countVowels.js:5
+file:///home/you/countVowels.js:5
     const letter = text[i].toLowerCase();
                            ^
 
 TypeError: Cannot read properties of undefined (reading 'toLowerCase')
-    at countVowels (/home/you/countVowels.js:5:28)
-    at Object.<anonymous> (/home/you/countVowels.js:15:13)
-    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at countVowels (file:///home/you/countVowels.js:5:28)
+    at file:///home/you/countVowels.js:15:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
 ```
 
 | Part | What it tells you |
@@ -42,8 +42,8 @@ TypeError: Cannot read properties of undefined (reading 'toLowerCase')
 | `Cannot read properties of undefined` | Something is `undefined`, and the code tried to use it. |
 | `(reading 'toLowerCase')` | The code tried to use `.toLowerCase` on it. So `text[i]` is `undefined`. |
 | `at countVowels (...:5:28)` | The function, the line (5) and the column (28). |
-| `at Object.<anonymous> (...:15:13)` | The line that called `countVowels`. This is the stack trace: how the program got there. |
-| `at Module._compile (node:internal...` | Lines that start with `node:` are inside Node.js. Ignore them. |
+| `at file:///...:15:13` | The line that called `countVowels`. This is the stack trace: how the program got there. |
+| `at ModuleJob.run (node:internal...` | Lines that start with `node:` are inside Node.js. Ignore them. |
 
 The error message doesn't say why `text[i]` is `undefined`. It tells you where to look. That's step 3 of the loop, done for you.
 

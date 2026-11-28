@@ -39,13 +39,13 @@ npm run task3
 ```
 
 ```
- FAIL  uppercase vowels are counted
- AssertionError: expected 0 to be 2
+ FAIL  task-3/countVowels.test.js > inputs that the assignment does not show > uppercase vowels are counted
+AssertionError: expected +0 to be 2 // Object.is equality
 
- FAIL  mixed case is counted
- AssertionError: expected 1 to be 2
+ FAIL  task-3/countVowels.test.js > inputs that the assignment does not show > mixed case is counted
+AssertionError: expected 1 to be 2 // Object.is equality
 
- Tests  2 failed | 6 passed (8)
+      Tests  2 failed | 6 passed (8)
 ```
 
 Now you have a reproduction, and it fails every time. The smallest one is `countVowels("A")`, which returns `0`.

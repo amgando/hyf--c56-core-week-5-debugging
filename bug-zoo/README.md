@@ -4,7 +4,7 @@ Eight small functions. Each function has one bug. Each bug is a different type. 
 
 Your job: make all tests pass. Change the function. Don't change the tests.
 
-Run the commands from the top folder of this repo, `c56-core-week-5/`, not from inside `bug-zoo/`.
+Run the commands from the top folder of this repo, the one with `package.json` in it, not from inside `bug-zoo/`.
 
 ```bash
 npm run zoo                    # all eight

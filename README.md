@@ -22,7 +22,7 @@ This repository goes with task 3 of the HackYourFuture Core program week 5 assig
 
 ## Setup
 
-You need Node.js 20 or later.
+You need Node.js 24 or later.
 
 ```bash
 npm install

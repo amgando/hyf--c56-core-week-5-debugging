@@ -12,6 +12,7 @@ The site has its own `package.json`, so the repo's `npm install` does not downlo
 | [scripts/](scripts/README.md) | The script that copies the pages, and the script behind `npm run site`. |
 | [src/](src/README.md) | The content settings and the style sheet. |
 | [package.json](package.json) | The site's packages and its own commands. |
+| [package-lock.json](package-lock.json) | The exact versions of those packages. |
 | [tsconfig.json](tsconfig.json) | TypeScript settings for `src/content.config.ts`, from Astro's strict preset. |
 
 ## Run
