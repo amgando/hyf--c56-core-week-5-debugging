@@ -2,7 +2,7 @@
 
 > این متن ترجمهٔ ماشینی است و هنوز خواننده‌ای که زبان مادری‌اش فارسی است آن را بازبینی نکرده است. متن انگلیسی مرجع است.
 
-بازآرایی کردن («refactor») کد («code») یعنی تغییر دادن شیوهٔ نوشتن آن، بی‌آنکه کاری که انجام می‌دهد تغییر کند. این نام و این روش از کتاب [Refactoring](https://refactoring.com/) نوشتهٔ <span dir="ltr">Martin Fowler</span> آمده‌اند.
+بازآرایی کردن («refactor») کد («code») یعنی تغییر دادن شیوهٔ نوشتن آن، بی‌آن‌که کاری که انجام می‌دهد تغییر کند. این نام و این روش از کتاب [Refactoring](https://refactoring.com/) نوشتهٔ <span dir="ltr">Martin Fowler</span> آمده‌اند.
 
 دو قاعده.
 
@@ -65,7 +65,7 @@ export function countVowels(text) {
 
 حلقه («loop») تغییری نکرده است. پیش از گام بعدی، تست‌ها را اجرا کنید.
 
-## گام ۲: اندیس حذف می‌شود
+## گام ۲: اندیس («index») حذف می‌شود
 
 حلقه از `i` فقط برای یک کار استفاده می‌کند: گرفتن هر حرف. حلقهٔ [`for...of`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of) هر حرف را مستقیم در اختیارتان می‌گذارد.
 
@@ -87,7 +87,7 @@ export function countVowels(text) {
 
 منبع: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
-نه `i` هست، نه `<` و نه `.length`. خطای off-by-one (یکی کم یا یکی زیاد) را که در تمرین ۳ بود، در این حلقه نمی‌توان نوشت.
+نه `i` هست، نه <span dir="ltr">`<`</span> و نه <span dir="ltr">`.length`</span>. خطای off-by-one (یکی کم یا یکی زیاد) را که در تمرین ۳ بود، در این حلقه نمی‌توان نوشت.
 
 ## گام ۳: برای این بررسی نامی می‌گذاریم
 

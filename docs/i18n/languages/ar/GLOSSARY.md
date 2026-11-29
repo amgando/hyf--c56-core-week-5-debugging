@@ -23,7 +23,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | assertion | التأكيد | A line in a test that checks one value. `AssertionError` in test output stays English. Not on the seven pages; use this word where it appears. |
 | assignment | الواجب | Main page. The week 5 homework. One task in it = المهمة. |
 | assumption | افتراض | Bug 3. Same root as فرضية (hypothesis). Keep them apart: an assumption sits in the code; a hypothesis is what you test. |
-| audit trail | سجلّ مكتوب بما جرّبته | Agans rule 6. Not the program log (السجل). |
+| audit trail | سجلّ مكتوب بما جرّبته | Agans rule 6. Not the program log (السجلّ). |
 | belt (Six Sigma) | الحزام | Martial arts image; keep it. Green belt = الحزام الأخضر؛ master black belt = الحزام الأسود الرئيسي. |
 | binary search | البحث الثنائي | Main page. |
 | blameless postmortem | مراجعة ما بعد الحادث دون لوم | See postmortem. Give the English beside it at first use. |
@@ -34,7 +34,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | browser | المتصفّح | |
 | bug | خطأ برمجي (الجمع: أخطاء برمجية) | Main page. Always with برمجي: bare خطأ is error. Never حشرة (the insect), علّة (used for vowels here) or عيب (defect). |
 | bug report | تقرير خطأ برمجي | |
-| bug zoo | حديقة حيوانات الأخطاء البرمجية | Keeps the zoo image. The folder name `bug-zoo` stays English. |
+| bug zoo | حديقة حيوانات للأخطاء البرمجية | Keeps the zoo image. The folder name `bug-zoo` stays English. |
 | call (a function call) | استدعاء | Verb: استدعِ. "One call" = استدعاء واحد. |
 | call stack | مكدّس الاستدعاءات | The panel name Call Stack stays English. |
 | cause | السبب | |
@@ -110,7 +110,7 @@ This glossary fixes the Arabic word for each technical term, so that every Arabi
 | library | مكتبة | |
 | line (of code) | سطر | |
 | Locate (step 3), location | حدِّد الموضع؛ الموضع | Main page. Step name stays English: "3. Locate (حدِّد الموضع)". A position in a string is also الموضع (main page). |
-| log (noun, verb) | السجل؛ اطبع القيمة | Main page. Never سجّل for logging: سجّل is commit. "Remove the logs" = احذف أسطر `console.log`. |
+| log (noun, verb) | السجلّ؛ اطبع القيمة | Main page. Never سجّل for logging: سجّل is commit. "Remove the logs" = احذف أسطر `console.log`. |
 | logpoint | logpoint | No settled Arabic word: keep English. Description at first use: نقطة تطبع رسالة ولا توقف البرنامج. |
 | look back (Pólya; after step 6) | راجِع؛ خطوة المراجعة | Main page Pólya row. |
 | loop (in code) | حلقة التكرار | Main page. Never دورة. |

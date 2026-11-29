@@ -41,7 +41,7 @@ Sorman gereken sorular:
 Dikkat etmen gerekenler:
 
 - "Çalışmıyor." Bu cümlede ne beklenen sonuç var ne de gerçek sonuç.
-- Arızayı ("failure") anlatmadan önce nedeni anlatmak ("döngü yanlış"). Neden henüz bilinmiyor.
+- Arızayı ("failure") anlatmadan önce nedeni anlatmak ("döngü ("loop") yanlış"). Neden henüz bilinmiyor.
 
 ## 3. adım: Locate (yerini bul)
 
@@ -55,7 +55,7 @@ Yöntem ikili arama ("binary search"):
 4. Doğruysa bug orta noktanın sonrasındadır. Yanlışsa bug orta noktanın öncesindedir.
 5. Aynısını bug'ın bulunduğu yarıyla tekrarla.
 
-1000 satırlık kodda on kez bakmak yeterlidir. Bu, 1000 elemanlı bir dizide ("array") yapılan ikili aramayla aynı sayıdır.
+1000 satırlık kodda on kez bakmak yeterlidir. 1000 elemanlı bir dizide ("array") yapılan ikili aramada da sayı aynıdır.
 
 Yerini bulmanın başka yolları:
 
@@ -101,7 +101,7 @@ Bazen doğru düzeltme küçük değildir. Kodun yapısı belli bir tür bug'ın
 Dikkat etmen gerekenler:
 
 - Aynı anda üç değişiklik. Bug ortadan kalkar ve hangi değişikliğin düzeltme olduğu belli olmaz.
-- Yanlış sonuç veren o tek girdi için bir özel durum. Neden yerinde kalır.
+- Yanlış sonuç veren o tek girdi için bir özel durum. Asıl neden yerinde kalır.
 
 ## 6. adım: Check (doğrula)
 

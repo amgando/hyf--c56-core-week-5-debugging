@@ -19,9 +19,9 @@
 | [Debugging: The 9 Indispensable Rules](https://debuggingrules.com/), David Agans | Книжка | Коротка й практична. На вебсайті є плакат із дев'ятьма правилами. |
 | [The Pocket Guide to Debugging](https://wizardzines.com/zines/debugging-guide/), Julia Evans | Зін ("zine"), платний | Мальовані сторінки, які легко читати. |
 | [A few debugging resources](https://jvns.ca/blog/2019/06/23/a-few-debugging-resources/), Julia Evans | Стаття | Список інших статей. |
-| [Debugging mysteries](https://mysteries.wizardzines.com/), Julia Evans | Інтерактивний ресурс | Невеликі ігри з налагодження ("debugging"), у яких ви вибираєте, на що подивитися далі. Теми розраховані на пізніший етап навчання. Метод той самий. |
+| [Debugging mysteries](https://mysteries.wizardzines.com/), Julia Evans | Інтерактивний ресурс | Невеликі ігри з налагодження ("debugging"), у яких ви вибираєте, на що подивитися далі. Теми розраховані на пізніший етап програми. Метод той самий. |
 | [How to Debug](https://blog.regehr.org/archives/199), John Regehr | Стаття | Науковий метод у налагодженні, як його описує професор комп'ютерних наук. |
-| [Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/), MIT, The Missing Semester | Лекція й конспект | Для пізнішого етапу навчання. Варто знати, що такий матеріал існує. |
+| [Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/), MIT, The Missing Semester | Лекція й конспект | Для пізнішого етапу програми. Варто знати, що такий матеріал існує. |
 | [Why Programs Fail](https://www.whyprogramsfail.com/), Andreas Zeller | Книжка | Основне академічне джерело. |
 | [The Debugging Book](https://www.debuggingbook.org/), Andreas Zeller | Онлайн-книжка, безкоштовна | Показує, як автоматизувати налагодження. Для поглибленого рівня. Код написано мовою Python. |
 

@@ -39,7 +39,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | commit message | повідомлення коміту | |
 | condition (in code) | умова | Bug 6: «умови в неправильному порядку». Flag: in differential diagnosis, "conditions" are diseases: «захворювання». Never «умови» there. |
 | conditional breakpoint | умовна точка зупину ("conditional breakpoint") | Menu item **Edit Breakpoint** stays English. |
-| contain (the problem, 8D step D3) | стримати проблему; зупинити шкоду | Flag: avoid «локалізувати», which reads like step 3, Locate. |
+| contain (the problem, 8D step D3) | стримати проблему; зупинити поширення шкоди | Flag: avoid «локалізувати», which reads like step 3, Locate. |
 | control (systems thinking) | керування ("control") | As on the main page. Being able to make the system do what you want. Flag: not «контроль», which reads as inspection or checking. |
 | Control (DMAIC step) | контролювати; контроль | As on the main page. Only for the DMAIC step and the DMAIC idea "Control" in frameworks.md. |
 | correct | правильний | As on the main page. |
@@ -71,7 +71,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | expression | вираз | |
 | Extract Function | Extract Function | Stays English. Name of a refactoring in Fowler's catalogue. |
 | failing test; passing test | тест, що не проходить; тест, що проходить | As on the main page. |
-| failure | збій ("failure") | As on the main page. A wrong result that you can see. Not «провал», not «невдача». |
+| failure | збій ("failure") | As on the main page. A wrong result that you can see. Not «провал», not «невдача». One exception, ruled in pass 1: «Невдала перевірка — це не провал» on the main page uses the everyday word on purpose; there "failure" is not the technical term. |
 | feature (of the debugger) | можливість | Flag: never «функція», which is "function". |
 | file | файл | File names stay English. |
 | fishbone diagram; Ishikawa diagram | діаграма «риб'ячий скелет» ("fishbone diagram"); діаграма Ishikawa | The person's name stays in Latin letters. Head of the fish: «голова риби». Bone: «кістка». |
@@ -114,7 +114,7 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 | method names | OODA loop, PDCA, DMAIC, Six Sigma, 8D, A3, CMMI, TRAFFIC, Agile, Kepner-Tregoe, Causal Analysis and Resolution | Stays English. |
 | milestone | етап | As on the main page: «п'ять етапів». |
 | minimal reproduction | мінімальний сценарій відтворення | The Stack Overflow title "How to create a minimal, reproducible example" stays English. |
-| mindset | настанова мислення | As on the main page. Not «склад розуму»: it suggests an inborn temperament. |
+| mindset | внутрішня настанова | As on the main page. Not «склад розуму»: it suggests an inborn temperament. |
 | mistake (in the code) | хиба | As on the main page. "Who made the mistake?": «хто помилився?». Keep the noun «помилка» for "error". |
 | model of the code ("your own model of the code") | уявлення про код | |
 | mutation testing | мутаційне тестування ("mutation testing") | |
@@ -218,5 +218,5 @@ This glossary fixes the Ukrainian word for each term, so that every Ukrainian pa
 - "Answer": «Відповідь».
 - "What to watch for": «Чого остерігатися».
 - "Goal": «Мета».
-- The step 2 sentence: «Я очікую X. Я отримую Y.» With a call: «Я очікую, що `<виклик>` поверне `<значення>`. Я отримую `<інше значення>`.» The present tense avoids the gendered past forms «очікував» and «очікувала». The main page uses it.
+- The step 2 sentence: «Я очікую X. Я отримую Y.» With a call: «Я очікую, що виклик `<this call>` поверне `<this value>`. Він повертає `<that value>`.» The placeholders stay English (TRANSLATING.md, rule 5). The present tense avoids the gendered past forms «очікував» and «очікувала». The main page uses it.
 - The step 6 question: «Чи проходить тепер тест, який не проходив до виправлення?» (main page). On the card in the-loop.md: «Чи проходить тепер тест, який не проходив, і всі інші тести теж?»

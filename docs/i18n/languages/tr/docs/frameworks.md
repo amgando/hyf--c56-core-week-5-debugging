@@ -37,7 +37,7 @@ Hata ayıklama, deneyi çok hızlı olan bilimsel yöntemdir. Önemli olan kıs�
 
 Amerika Birleşik Devletleri Hava Kuvvetleri'nde albay olan John Boyd, [OODA loop](https://en.wikipedia.org/wiki/OODA_loop) yöntemini ortaya koydu: gözlemle, durumu değerlendir, karar ver, harekete geç. Onu hava muharebesindeki pilotlar için geliştirdi.
 
-Boyd'un fikri şu: çevrimi ne kadar hızlı döndüğün, tek turda verilen mükemmel bir karardan daha önemlidir. Hata ayıklama için anlamı şu: birçok küçük deney, tek bir uzun düşünme süresinden daha iyidir. Çevrimdeki her tur bir dakika sürüyorsa, yanlış bir hipotez sana yalnızca bir dakikaya mal olur.
+Boyd'un fikri şu: çevrimdeki hız, tek turda verilen mükemmel bir karardan daha önemlidir. Hata ayıklama için anlamı şu: birçok küçük deney, tek bir uzun düşünme süresinden daha iyidir. Çevrimdeki her tur bir dakika sürüyorsa, yanlış bir hipotez sana yalnızca bir dakikaya mal olur.
 
 "Durumu değerlendir" ("orient") şu demek: gözlemlediklerinle, durumun kafandaki resmini güncelle. Hata ayıklamada bu, bir tahminin yanlış çıktığı ve kod ("code") hakkında inandığın şeyi değiştirdiğin andır.
 
@@ -64,7 +64,7 @@ DMAIC'ten iki fikir kod için de geçerli:
 
 Bunu 3. göreve uygularsak:
 
-1. `countVowels("HELLO")` neden 0 döndürüyor? Çünkü `"E" === "e"` ifadesinin sonucu false.
+1. `countVowels("HELLO")` neden 0 döndürüyor? Çünkü `"E" === "e"` ifadesinin sonucu `false`.
 2. Kod neden yalnızca küçük harfle karşılaştırıyor? Çünkü kodu yazan kişi yalnızca küçük harfli girdiyi ("input") düşündü.
 3. Neden? Çünkü ödevdeki örneklerin hepsi küçük harf.
 4. Neden hiçbir test bunu bulmadı? Çünkü büyük harfli girdiyle yapılan bir test yoktu.
@@ -92,7 +92,7 @@ Charles Kepner ve Benjamin Tregoe bu yöntemi 1965'te ortaya koydu. En bilinen a
 | Hangi girdi yanlış sonuç veriyor? | `"HELLO"`, `"Apple"` | `"hello"`, `"data"`, `""` |
 | Hangi harfler sayılmıyor? | `"A"`, `"E"`, `"O"` | `"a"`, `"e"`, `"o"` |
 
-Neden, iki sütunu da açıklamalı. "Olan" sütunu için doğru olup "Olmayan" sütunu için doğru olmayan şey, bakman gereken yerdir. Burada bu şey büyük harf.
+Sorunun nedeni, iki sütunu da açıklamalı. "Olan" sütunu için doğru olup "Olmayan" sütunu için doğru olmayan şey, bakman gereken yerdir. Burada bu fark büyük harf.
 
 ### Ishikawa diagram
 
@@ -154,12 +154,12 @@ David Agans, 2002'de [Debugging: The 9 Indispensable Rules](https://debuggingrul
 | 4. Böl ve yönet | 3. Locate |
 | 5. Her seferinde tek bir şeyi değiştir | 5. Fix |
 | 6. Bir denetim izi tut | Tüm adımlar: neyi denediğini not et |
-| 7. Fişe bak | Takıldığında: bakmadığın şeye bak |
-| 8. Başka bir gözden görüş al | Takıldığında: yardım iste |
+| 7. Fişe bak | Takıldığında: bakmadığın şeylere bak |
+| 8. Bir de başkasının gözünden bak | Takıldığında: yardım iste |
 | 9. Sen düzeltmediysen, düzelmemiştir | 6. Check |
 
 ### TRAFFIC
 
-Andreas Zeller, [Why Programs Fail](https://www.whyprogramsfail.com/) kitabını yazdı. Yöntemi TRAFFIC: sorunu takip et, onu yeniden oluştur, test örneğini ("test case") otomatikleştir ve sadeleştir, olası kaynakları bul, en olası kaynaklara odaklan, neden-sonuç zincirini izole et, kusuru düzelt.
+Andreas Zeller, [Why Programs Fail](https://www.whyprogramsfail.com/) kitabını yazdı. Yöntemi TRAFFIC: sorunu takip et, onu yeniden oluştur, test vakasını ("test case") otomatikleştir ve sadeleştir, olası kaynakları bul, en olası kaynaklara odaklan, neden-sonuç zincirini izole et, kusuru düzelt.
 
 Zeller, ana sayfanın 3. görev hakkında söylediklerine kesin adlar da veriyor. "Kusur", koddaki bir yanlışlıktır. Kod çalıştığında kusur bir "enfeksiyona" ("infection") yol açabilir: programın durumunda yanlış bir değer. Enfeksiyon çıktıya ulaşırsa bir "arıza" görürsün. 3. görevde `<=` kusuru her seferinde çalışır, ama durumu enfekte etmez, bu yüzden arıza olmaz.

@@ -22,7 +22,7 @@ Her hata ayıklama ("debugging") aracı sana görünürlük ("visibility") verir
 
 Sorun giderme ("troubleshooting") açısından uzman ile yeni başlayan arasındaki sayılı farklardan biri, uzmanın neyi görmezden geleceğini bilmesidir. Yeni başlayan ise gereksiz detaylar ve "minutiae" (çok küçük, ince ayrıntılar) karşısında bunalır. Yeni başlayan bir programcı olarak, bir hata mesajı gördüğünde neye dikkat etmen gerektiğinden pek emin değilsin. Programın bir hata fırlattığında her şeyin bu kadar karmaşık görünmesinin nedeni de bu: büyük, yoğun bir yığın izini ve hatanın bütün ayrıntılarını görüyorsun. Uzman ise hata mesajının yalnızca görmek istediği kısımlarını görür; bunların arasında asıl hata mesajı, satır numarası ve dosya adı vardır. Yığın izinde kendi yazdığı kodla ilgili noktalara da dikkat edebilir.
 
-İlk bir iki hafta boyunca, aldığın her hata mesajını okumaya en az 30 uzun saniye ayır. Gerçekten 30 saniye geçir: hatayı oku, parçalarına ayır, tadını çıkar; şu kısmın ne anlama geldiğini, bu kısmın ne anlama geldiğini, hangi dosyanın ve satırın sorumlu olduğunu, hata mesajının ne olduğunu, o hata mesajının neden orada ortaya çıktığını ve benzerlerini anlamaya çalış. Her hataya 30 saniye kadar ayırdığın bu yatırım başta fazla gibi görünecek. Ama hatalara gerçekten merak duyarsan, oldukça kısa sürede derin bir nedensellik duygusu geliştireceksin: bu hatayı gördüğünde, büyük ihtimalle onu genellikle ortaya çıkaran şey budur.
+İlk bir iki hafta boyunca, aldığın her hata mesajını okumaya en az 30 uzun saniye ayır. Gerçekten 30 saniye geçir: hatayı oku, parçalarına ayır, tadını çıkar; şu kısmın ne anlama geldiğini, bu kısmın ne anlama geldiğini, hangi dosyanın ve satırın sorumlu olduğunu, hata mesajının ne olduğunu, o hata mesajının neden orada ortaya çıktığını ve benzerlerini anlamaya çalış. Her hataya 30 saniye kadar ayırdığın bu yatırım başta fazla gibi görünecek. Ama hatalara gerçekten merak duyarsan, oldukça kısa sürede derin bir nedensellik duygusu geliştireceksin: bu hatayı gördüğünde, ona büyük ihtimalle neyin yol açtığını hemen fark edersin.
 
 Aşağıda bir hata mesajı var; okunacak kısımları ve görmezden gelinecek kısımlarıyla birlikte. Bu, `countVowels` fonksiyonunun ("function") şu sürümü için Node.js'in verdiği çıktı. Bu sürümde `i <= text.length` döngüsü ("loop") var ve fonksiyon `text[i].toLowerCase()` çağırıyor:
 
@@ -79,8 +79,8 @@ Aynı hata ayıklayıcı tarayıcıda da var. Chrome'da DevTools'u aç ve **Sour
 ## Testler
 
 - Başarısız olan bir test, bir yeniden oluşturma senaryosudur ("reproduction").
-- Geçen bir test, doğrulamadır ("Check").
-- Sakladığın bir test, gelecekte aynı bug'a karşı bir bekçidir.
+- Geçen bir test, doğrulamadır.
+- Sakladığın bir test, gelecekte aynı bug'a karşı bir korumadır.
 
 Tek bir test üzerinde çalışmak için `test(` kısmını `test.only(` olarak değiştir. Bir testi kısa bir süre atlamak için onu `test.skip(` olarak değiştir. İşin bitince bunları eski hâline getir.
 
@@ -97,7 +97,7 @@ Bu bölüm 5. haftanın ötesine geçiyor. Merak ediyorsan oku.
 | [Mutasyon testi](https://en.wikipedia.org/wiki/Mutation_testing) ("mutation testing") | Araç kodunun içine bilerek küçük bug'lar koyar (örneğin `<` işaretini `<=` yapar) ve testlerinin bunu fark edip etmediğine bakar. Testlerini test eder. |
 | [Kaos mühendisliği](https://en.wikipedia.org/wiki/Chaos_engineering) ("chaos engineering") | Büyük sistemleri olan ekipler, geri kalanının çalışmaya devam edip etmediğini görmek için sistemin parçalarını bilerek ve rastgele kapatır. |
 
-Aşağıda, [fast-check](https://fast-check.dev/) adlı bir kütüphaneyle 3. görevdeki fonksiyona uygulanan property-based testing var. Ona hiç örnek vermiyoruz. Tek bir kural veriyoruz: büyük harfli metin ile küçük harfli metinde aynı sayıda sesli harf vardır.
+Aşağıda, [fast-check](https://fast-check.dev/) adlı kütüphaneyle 3. görevdeki fonksiyon için yazılmış bir property-based testing örneği var. Ona hiç örnek vermiyoruz. Tek bir kural veriyoruz: büyük harfli metin ile küçük harfli metinde aynı sayıda sesli harf vardır.
 
 ```js
 import { test } from "vitest";
@@ -151,7 +151,7 @@ Sormadan önce şu dört şeyi hazırla:
 | Beklenen ve gerçek sonuç | 2. adımdaki cümlen ve varsa hata mesajının tamamı. |
 | Ne denediğin | Hipotezlerin ("hypotheses") ve her birinin ne gösterdiği. |
 
-Bu dört şeyi hazırlarken çoğu zaman bug'ı kendin bulursun. Bu hazırlık, çevrimin 1. ila 4. adımlarıdır.
+Bu dört şeyi hazırlarken çoğu zaman bug'ı kendin bulursun. Bu hazırlık, çevrimin ilk dört adımıdır.
 
 ## Çevrimde yapay zekâ
 

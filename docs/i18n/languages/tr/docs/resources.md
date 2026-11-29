@@ -2,7 +2,7 @@
 
 > Bu sayfa bir makine çevirisidir. Ana dili Türkçe olan bir okur henüz gözden geçirmedi. Esas alınacak metin İngilizce metindir.
 
-Tüm bağlantılar 26 Kasım 2026'da denendi.
+Tüm bağlantıların çalıştığı 26 Kasım 2026'da doğrulandı.
 
 ## Bu üçüyle başla
 

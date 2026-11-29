@@ -50,7 +50,7 @@ This glossary fixes the Russian word for each term, so that every Russian page u
 | condition (in code) | условие | |
 | condition (medical) | заболевание | frameworks.md, differential diagnosis: "lists all conditions". Not «условие». |
 | conditional breakpoint | условная точка останова | |
-| contain the problem (8D, D3) | сдержать проблему | Not «локализовать»: it reads like step 3, Locate. |
+| contain the problem (8D, D3) | ограничить последствия проблемы | Not «локализовать»: it reads like step 3, Locate. |
 | control | контроль | As in ru/README.md. DMAIC step: контролировать. Must differ from check (проверка). |
 | counterexample | контрпример | fast-check output stays English. |
 | crash | аварийное завершение; программа завершается с ошибкой | «Падать» is kept for tests («тест падает»). |
@@ -235,7 +235,7 @@ This glossary fixes the Russian word for each term, so that every Russian page u
 ## Fixed phrases
 
 - Quote line under each title, copied from ru/README.md: `> Это машинный перевод. Его ещё не проверил носитель русского языка. Эталоном считается английский текст.`
-- "Step N": «Шаг N». A heading reads «Шаг 1: Reproduce». The Russian gloss goes beside the step name at its first use on each page.
+- "Step N": «Шаг N». A heading reads «Шаг 1: Reproduce». The Russian gloss goes beside the step name at its first use on each page. When the heading is the first use, the gloss is in the heading: «Шаг 1: Reproduce (воспроизведите)».
 - "Hint": «Подсказка»
 - "Answer": «Ответ»
 - "What to watch for": «Чего остерегаться»

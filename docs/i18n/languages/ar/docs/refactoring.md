@@ -87,7 +87,7 @@ export function countVowels(text) {
 
 المصدر: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.js).
 
-لا يوجد `i`، ولا `<`، ولا `.length`. الغلطة بفارق واحد (<span dir="ltr">"off-by-one error"</span>) التي كانت في المهمة 3 لا يمكن أن تُكتب في حلقة التكرار هذه.
+لا يوجد `i`، ولا <span dir="ltr">`<`</span>، ولا <span dir="ltr">`.length`</span>. الغلطة بفارق واحد <span dir="ltr">("off-by-one error")</span> التي كانت في المهمة 3 لا يمكن أن تُكتب في حلقة التكرار هذه.
 
 ## الخطوة 3: يصبح للتحقّق اسم
 
@@ -119,7 +119,7 @@ export function countVowels(text) {
 
 ## التحقّق
 
-تُشغَّل حالات الاختبار (<span dir="ltr">"test cases"</span>) الثماني نفسها على كل خطوة من الخطوات الثلاث.
+تُشغَّل حالات الاختبار الثماني نفسها <span dir="ltr">("test cases")</span> على كل خطوة من الخطوات الثلاث.
 
 ```bash
 npm run task3:refactoring

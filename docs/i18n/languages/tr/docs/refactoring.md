@@ -41,7 +41,7 @@ Kod çalışıyor. Nasıl yazıldığına dair üç şey daha iyi olabilir ve he
 
 ## 1. adım: beş koşul veriye dönüşüyor
 
-Beş karşılaştırma tek bir şey söylüyor: "bu harf sesli harfler listesinde mi?" Liste bir string olabilir ve bu denetimi [`includes`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes) yapabilir.
+Beş karşılaştırma tek bir şey söylüyor: "Bu harf sesli harfler listesinde mi?" Liste bir string olabilir ve bu denetimi [`includes`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes) yapabilir.
 
 ```js
 const VOWELS = "aeiou";
@@ -89,7 +89,7 @@ Kaynak: [task-3/refactoring/step-2.js](../../../../../task-3/refactoring/step-2.
 
 Ne `i` var ne `<` ne de `.length`. 3. görevdeki off-by-one hatası ("off-by-one error", yani bir adım fazla ya da eksik) bu döngüde yazılamaz.
 
-## 3. adım: bu denetime bir ad veriliyor
+## 3. adım: koşul denetimi bir ad kazanıyor
 
 Koşul bir soruyu cevaplıyor: bu harf sesli harf mi? Küçük bir fonksiyon ("function") bu soruyu adı olarak taşıyabilir. Bu refactoring'e "[Extract Function](https://refactoring.com/catalog/extractFunction.html)" denir.
 
@@ -115,11 +115,11 @@ export function countVowels(text) {
 
 Kaynak: [task-3/refactoring/step-3.js](../../../../../task-3/refactoring/step-3.js).
 
-Döngü artık neredeyse uyguladığı cümle gibi okunuyor: metnin her harfi için, harf sesli harfse onu say.
+Döngü artık neredeyse ifade ettiği cümle gibi okunuyor: metnin her harfi için, harf sesli harfse onu say.
 
 ## Doğrulama
 
-Aynı sekiz test örneği ("test case"), üç adımın her birinde çalışır.
+Aynı sekiz test vakası ("test case"), üç adımın her birinde çalışır.
 
 ```bash
 npm run task3:refactoring
@@ -130,7 +130,7 @@ npm run task3:refactoring
       Tests  24 passed (24)
 ```
 
-Sekiz test örneği, üç sürüm, 24 sonuç. Hiçbiri değişmedi.
+Sekiz test vakası, üç sürüm, 24 sonuç. Hiçbiri değişmedi.
 
 ## Ne zaman refactor etmemelisin
 

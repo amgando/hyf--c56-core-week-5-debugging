@@ -72,7 +72,7 @@ This glossary fixes the Persian word for each term on every page; "Main page" in
 | mindset | ذهنیت | Main page. |
 | method | روش | Main page: «روش علمی». |
 | field (of work) | حوزه | Main page. Not میدان. |
-| framework | روش | Only in the file name frameworks.md, which stays. Not فریم‌ورک, which reads as a software framework. |
+| framework | چارچوب | Only in the file name frameworks.md, which stays. Not روش, which is method. Not فریم‌ورک, which reads as a software framework. |
 | experiment | آزمایش | Main page. Also a medical test in frameworks.md. Never تست. |
 | assumption | فرض | Bug 3. Keep apart from فرضیه (hypothesis). |
 | cause | علت | |
@@ -126,7 +126,7 @@ This glossary fixes the Persian word for each term on every page; "Main page" in
 | highlighted (line) | برجسته | «خط برجسته می‌شود». |
 | browser | مرورگر | |
 | environment | محیط | |
-| index | اندیس | The usual word among Persian developers. Not جایگاه (position). |
+| index | اندیس | The usual word among Persian developers in Iran. English at first use: readers from Afghanistan know «index». Not جایگاه (position). |
 | position (in a string) | جایگاه | Main page. |
 | condition (in code) | شرط | Plural شرط‌ها. Never شرایط, which reads as circumstances. |
 | branch (of an `if`, in Git) | شاخه | |

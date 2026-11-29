@@ -13,7 +13,7 @@ This glossary fixes the Turkish word for each term, so that every Turkish page u
 | function | fonksiyon | |
 | test | test | Turkish word, no apostrophe: testi, testler, testini. No gloss. The Turkish word is the English word, so the English is not repeated in quotes (TRANSLATING.md, rule 4). |
 | test file | test dosyası | |
-| test case | test örneği | First use on a page: test örneği ("test case"). Forms: test örneğini, test örnekleri. "senaryo" is reserved for reproduction, and "durum" is state. |
+| test case | test vakası | First use on a page: test vakası ("test case"). Forms: test vakasını, test vakaları. Not "test örneği": it reads as a sample test. "senaryo" is reserved for reproduction, and "durum" is state. |
 | input | girdi | |
 | output | çıktı | |
 | error | hata | Different word from bug. "stop with an error" → "hatayla durmak" (main page). |

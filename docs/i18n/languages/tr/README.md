@@ -38,7 +38,7 @@ npm test
 | `npm test` | Tüm testler |
 | `npm run task3` | 3. görevdeki fonksiyonun ("function") testleri |
 | `npm run task3:fixed` | 3. görevin iki düzeltmesinin testleri |
-| `npm run task3:refactoring` | Üç refactoring adımının testleri |
+| `npm run task3:refactoring` | Üç refactoring (kodun ne yaptığını değiştirmeden nasıl yazıldığını değiştirme) adımının testleri |
 | `npm run zoo` | Bug hayvanat bahçesinin testleri |
 | `npx vitest run bug-zoo/01` | Tek bir bug'ın testleri |
 
@@ -144,7 +144,7 @@ countVowels(""): 0
 
 - **Kusur**, koddaki bir yanlışlıktır.
 - **Arıza**, görebildiğin yanlış bir sonuçtur.
-- Kodda bir kusur olabilir ve hiçbir arıza ortaya çıkmayabilir. Arızayı ancak doğru girdiyi seçtiğinde görürsün.
+- Kodda bir kusur olabilir ve hiçbir arıza ortaya çıkmayabilir. Arızayı ancak onu ortaya çıkaran girdiyi seçtiğinde görürsün.
 
 Yani 3. görevin ilk adımı hata ayıklayıcıyı açmak değil. İlk adım, yanlış sonuç veren bir girdi bulmak. [task-3/](../../../../task-3/README.md) sayfasında devam et.
 

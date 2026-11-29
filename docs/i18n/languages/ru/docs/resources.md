@@ -17,11 +17,11 @@
 | Материал | Тип | Примечания |
 |---|---|---|
 | [Debugging: The 9 Indispensable Rules](https://debuggingrules.com/), David Agans | Книга | Короткая и практичная. На сайте есть плакат с девятью правилами. |
-| [The Pocket Guide to Debugging](https://wizardzines.com/zines/debugging-guide/), Julia Evans | Зин ("zine"), платный | Рисованные страницы, читается легко. |
+| [The Pocket Guide to Debugging](https://wizardzines.com/zines/debugging-guide/), Julia Evans | Зин ("zine"), платный | Рисованные страницы, легко читаются. |
 | [A few debugging resources](https://jvns.ca/blog/2019/06/23/a-few-debugging-resources/), Julia Evans | Статья | Список других статей. |
 | [Debugging mysteries](https://mysteries.wizardzines.com/), Julia Evans | Интерактивный материал | Небольшие игры по отладке ("debugging"), в которых вы выбираете, что посмотреть дальше. Темы рассчитаны на более поздний этап программы обучения. Метод тот же. |
 | [How to Debug](https://blog.regehr.org/archives/199), John Regehr | Статья | Научный метод ("scientific method") в отладке, изложенный профессором информатики. |
-| [Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/), MIT, The Missing Semester | Лекция и конспект | Для более позднего этапа программы обучения. Полезно знать, что такой курс есть. |
+| [Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/), MIT, The Missing Semester | Лекция и конспект | Для более позднего этапа программы обучения. Полезно знать, что такая лекция есть. |
 | [Why Programs Fail](https://www.whyprogramsfail.com/), Andreas Zeller | Книга | Основная академическая книга по теме. |
 | [The Debugging Book](https://www.debuggingbook.org/), Andreas Zeller | Онлайн-книга, бесплатная | Показывает, как автоматизировать отладку. Продвинутый уровень. Код написан на Python. |
 
@@ -54,7 +54,7 @@
 |---|---|---|
 | [Off-by-one error](https://en.wikipedia.org/wiki/Off-by-one_error), Wikipedia | Статья | Задание 3, баг 1 и баг 2 |
 | [The Floating-Point Guide](https://floating-point-gui.de/) | Сайт | Баг 8 |
-| [Heisenbug](https://en.wikipedia.org/wiki/Heisenbug), Wikipedia | Статья | Плавающие ("intermittent") баги и другие баги, у которых есть имена |
+| [Heisenbug](https://en.wikipedia.org/wiki/Heisenbug), Wikipedia | Статья | Плавающие ("intermittent") баги и другие баги, у которых есть собственные названия |
 | [Delta debugging](https://en.wikipedia.org/wiki/Delta_debugging), Wikipedia | Статья | Как компьютер может уменьшить воспроизводимый пример ("reproduction") за вас |
 
 ## Другие области
