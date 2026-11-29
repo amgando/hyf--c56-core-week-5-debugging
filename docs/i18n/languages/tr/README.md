@@ -38,6 +38,7 @@ npm test
 | `npm test` | Tüm testler |
 | `npm run task3` | 3. görevdeki fonksiyonun ("function") testleri |
 | `npm run task3:fixed` | 3. görevin iki düzeltmesinin testleri |
+| `npm run task3:refactoring` | Üç refactoring adımının testleri |
 | `npm run zoo` | Bug hayvanat bahçesinin testleri |
 | `npx vitest run bug-zoo/01` | Tek bir bug'ın testleri |
 

@@ -38,6 +38,7 @@ npm test
 | `npm test` | كل الاختبارات |
 | `npm run task3` | اختبارات دالّة <span dir="ltr">("function")</span> المهمة 3 |
 | `npm run task3:fixed` | اختبارات إصلاحَي المهمة 3 |
+| `npm run task3:refactoring` | اختبارات خطوات إعادة هيكلة الكود الثلاث |
 | `npm run zoo` | اختبارات حديقة حيوانات الأخطاء البرمجية |
 | `npx vitest run bug-zoo/01` | اختبارات خطأ برمجي واحد |
 

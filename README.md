@@ -36,6 +36,7 @@ npm test
 | `npm test` | All tests |
 | `npm run task3` | The tests for the task 3 function |
 | `npm run task3:fixed` | The tests for the two fixes of task 3 |
+| `npm run task3:refactoring` | The tests for the three refactoring steps |
 | `npm run zoo` | The tests for the bug zoo |
 | `npx vitest run bug-zoo/01` | The tests for one bug |
 

@@ -38,6 +38,7 @@ npm test
 | `npm test` | Усі тести |
 | `npm run task3` | Тести для функції ("function") із завдання 3 |
 | `npm run task3:fixed` | Тести для двох виправлень завдання 3 |
+| `npm run task3:refactoring` | Тести для трьох кроків рефакторингу |
 | `npm run zoo` | Тести для зоопарку багів |
 | `npx vitest run bug-zoo/01` | Тести для одного багу |
 

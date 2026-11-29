@@ -38,6 +38,7 @@ npm test
 | `npm test` | همهٔ تست‌ها |
 | `npm run task3` | تست‌های تابع («function») تمرین ۳ |
 | `npm run task3:fixed` | تست‌های دو اصلاحِ تمرین ۳ |
+| `npm run task3:refactoring` | تست‌های سه گامِ بازآرایی کد |
 | `npm run zoo` | تست‌های باغ‌وحش باگ‌ها |
 | `npx vitest run bug-zoo/01` | تست‌های یک باگ |
 
